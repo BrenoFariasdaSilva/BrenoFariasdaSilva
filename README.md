@@ -179,18 +179,25 @@ All-time WakaTime data; the table shows selected languages and the percentages r
 <!--START_SECTION:waka-->
 
 ```text
-From: 09 July 2021 - To: 27 November 2026
+From: 09 July 2021 - To: 28 November 2026
 
-Total Time: 4,318 hrs 42 mins
+Total Time: 4,410 hrs 45 mins
 
-Python                             2,446 hrs 44 mins     ██████████████░░░░░░░░░░░   55.50 %
+Python                             2,446 hrs 44 mins     ██████████████░░░░░░░░░░░   55.47 %
 Bash                               476 hrs 19 mins       ██▓░░░░░░░░░░░░░░░░░░░░░░   10.80 %
-C                                  244 hrs 54 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.56 %
-Markdown                           241 hrs 20 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.47 %
+C                                  244 hrs 54 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.55 %
+Markdown                           241 hrs 31 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.48 %
 Java                               154 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 %
-TypeScript                         126 hrs 23 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.87 %
-Text                               126 hrs 12 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.86 %
-Other                              89 hrs 59 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.04 %
+Text                               127 hrs 12 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.88 %
+TypeScript                         126 hrs 31 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.87 %
+Other                              90 hrs 17 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.05 %
+BibTeX                             68 hrs 47 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.56 %
+AutoHotkey                         53 hrs 26 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.21 %
+TeX                                53 hrs 25 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.21 %
+C#                                 48 hrs 3 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.09 %
+JavaScript                         43 hrs 25 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.98 %
+Makefile                           37 hrs 44 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.86 %
+CSV                                23 hrs 34 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   00.53 %
 ```
 
 <!--END_SECTION:waka-->
