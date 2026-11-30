@@ -207,12 +207,10 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 <!--START_SECTION:activity-->
 1. Pushed to [BrenoFariasdaSilva/GitHub-Contribution-Analytics](https://github.com/BrenoFariasdaSilva/GitHub-Contribution-Analytics)
 2. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-3. Pushed to [BrenoFariasdaSilva/Angular-UI-Playground](https://github.com/BrenoFariasdaSilva/Angular-UI-Playground)
-4. Pushed to [BrenoFariasdaSilva/Proxy-List-Generator](https://github.com/BrenoFariasdaSilva/Proxy-List-Generator)
-5. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
-6. Pushed to [BrenoFariasdaSilva/Authy-iOS-MiTM](https://github.com/BrenoFariasdaSilva/Authy-iOS-MiTM)
-7. Pushed to [BrenoFariasdaSilva/Authy-MTK-Migrator](https://github.com/BrenoFariasdaSilva/Authy-MTK-Migrator)
-8. Pushed to [BrenoFariasdaSilva/MKV-Tracks-Metadata-Manager](https://github.com/BrenoFariasdaSilva/MKV-Tracks-Metadata-Manager)
+3. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
+4. Closed pull request [BrenoFariasdaSilva/Authy-iOS-MiTM #5](https://github.com/BrenoFariasdaSilva/Authy-iOS-MiTM/pull/5)
+5. Created issue discussion [BrenoFariasdaSilva/Authy-iOS-MiTM #1](https://github.com/BrenoFariasdaSilva/Authy-iOS-MiTM/issues/1)
+6. Created issue discussion [BrenoFariasdaSilva/Authy-iOS-MiTM #4](https://github.com/BrenoFariasdaSilva/Authy-iOS-MiTM/issues/4)
 <!--END_SECTION:activity-->
 
 ## LeetCode
