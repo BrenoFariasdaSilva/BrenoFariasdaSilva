@@ -179,18 +179,18 @@ All-time WakaTime data; the table shows selected languages and the percentages r
 <!--START_SECTION:waka-->
 
 ```text
-From: 09 July 2021 - To: 28 November 2026
+From: 09 July 2021 - To: 29 November 2026
 
-Total Time: 4,410 hrs 45 mins
+Total Time: 4,412 hrs 46 mins
 
-Python                             2,446 hrs 44 mins     ██████████████░░░░░░░░░░░   55.47 %
-Bash                               476 hrs 19 mins       ██▓░░░░░░░░░░░░░░░░░░░░░░   10.80 %
+Python                             2,446 hrs 48 mins     ██████████████░░░░░░░░░░░   55.45 %
+Bash                               476 hrs 19 mins       ██▓░░░░░░░░░░░░░░░░░░░░░░   10.79 %
 C                                  244 hrs 54 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.55 %
-Markdown                           241 hrs 31 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.48 %
-Java                               154 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.51 %
-Text                               127 hrs 12 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.88 %
-TypeScript                         126 hrs 31 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.87 %
-Other                              90 hrs 17 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.05 %
+Markdown                           241 hrs 44 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.48 %
+Java                               154 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 %
+Text                               127 hrs 40 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.89 %
+TypeScript                         126 hrs 52 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.88 %
+Other                              90 hrs 52 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.06 %
 BibTeX                             68 hrs 47 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.56 %
 AutoHotkey                         53 hrs 26 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.21 %
 TeX                                53 hrs 25 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.21 %
