@@ -205,8 +205,8 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [BrenoFariasdaSilva/GitHub-Contribution-Analytics](https://github.com/BrenoFariasdaSilva/GitHub-Contribution-Analytics)
-2. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+2. Pushed to [BrenoFariasdaSilva/GitHub-Contribution-Analytics](https://github.com/BrenoFariasdaSilva/GitHub-Contribution-Analytics)
 3. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
 4. Closed pull request [BrenoFariasdaSilva/Authy-iOS-MiTM #5](https://github.com/BrenoFariasdaSilva/Authy-iOS-MiTM/pull/5)
 5. Created issue discussion [BrenoFariasdaSilva/Authy-iOS-MiTM #1](https://github.com/BrenoFariasdaSilva/Authy-iOS-MiTM/issues/1)
