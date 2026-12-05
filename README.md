@@ -206,8 +206,13 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 
 <!--START_SECTION:activity-->
 1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-2. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
-3. Pushed to [BrenoFariasdaSilva/GitHub-Contribution-Analytics](https://github.com/BrenoFariasdaSilva/GitHub-Contribution-Analytics)
+2. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #4](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/4)
+3. Created issue discussion [BrenoFariasdaSilva/DDoS-Detector #4](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/4)
+4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #4](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/4)
+5. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #3](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/3)
+6. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #3](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/3)
+7. Pushed to [BrenoFariasdaSilva/GitHub-Contribution-Analytics](https://github.com/BrenoFariasdaSilva/GitHub-Contribution-Analytics)
+8. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
 <!--END_SECTION:activity-->
 
 ## LeetCode
