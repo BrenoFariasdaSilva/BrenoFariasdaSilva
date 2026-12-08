@@ -205,14 +205,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-2. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #4](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/4)
-3. Created issue discussion [BrenoFariasdaSilva/DDoS-Detector #4](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/4)
-4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #4](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/4)
-5. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #3](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/3)
-6. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #3](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/3)
-7. Pushed to [BrenoFariasdaSilva/GitHub-Contribution-Analytics](https://github.com/BrenoFariasdaSilva/GitHub-Contribution-Analytics)
-8. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
+1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #10](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/10)
+2. Closed issue [BrenoFariasdaSilva/DDoS-Detector #9](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/9)
+3. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #10](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/10)
+4. Updated issue [BrenoFariasdaSilva/DDoS-Detector #9](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/9)
+5. Opened issue [BrenoFariasdaSilva/DDoS-Detector #9](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/9)
+6. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+7. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #8](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/8)
+8. Closed issue [BrenoFariasdaSilva/DDoS-Detector #7](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/7)
 <!--END_SECTION:activity-->
 
 ## LeetCode
