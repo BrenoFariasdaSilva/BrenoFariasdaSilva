@@ -205,14 +205,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #10](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/10)
-2. Closed issue [BrenoFariasdaSilva/DDoS-Detector #9](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/9)
-3. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #10](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/10)
-4. Updated issue [BrenoFariasdaSilva/DDoS-Detector #9](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/9)
-5. Opened issue [BrenoFariasdaSilva/DDoS-Detector #9](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/9)
-6. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-7. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #8](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/8)
-8. Closed issue [BrenoFariasdaSilva/DDoS-Detector #7](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/7)
+1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+2. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #14](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/14)
+3. Closed issue [BrenoFariasdaSilva/DDoS-Detector #13](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/13)
+4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #14](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/14)
+5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #13](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/13)
+6. Opened issue [BrenoFariasdaSilva/DDoS-Detector #13](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/13)
+7. Opened issue [BrenoFariasdaSilva/DDoS-Detector #11](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/11)
+8. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #12](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/12)
 <!--END_SECTION:activity-->
 
 ## LeetCode
