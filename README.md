@@ -205,14 +205,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-2. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #14](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/14)
-3. Closed issue [BrenoFariasdaSilva/DDoS-Detector #13](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/13)
-4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #14](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/14)
-5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #13](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/13)
-6. Opened issue [BrenoFariasdaSilva/DDoS-Detector #13](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/13)
-7. Opened issue [BrenoFariasdaSilva/DDoS-Detector #11](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/11)
-8. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #12](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/12)
+1. Pushed to [BrenoFariasdaSilva/Python](https://github.com/BrenoFariasdaSilva/Python)
+2. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #16](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/16)
+3. Closed issue [BrenoFariasdaSilva/DDoS-Detector #15](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/15)
+4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #16](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/16)
+5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #15](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/15)
+6. Opened issue [BrenoFariasdaSilva/DDoS-Detector #15](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/15)
+7. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+8. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #14](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/14)
 <!--END_SECTION:activity-->
 
 ## LeetCode
