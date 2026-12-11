@@ -52,6 +52,22 @@ My interests include software engineering, machine learning, distributed systems
 
 [View all public repositories](https://github.com/BrenoFariasdaSilva?tab=repositories&sort=stargazers)
 
+## OSS Contributions
+
+<!-- OSS-CONTRIBUTIONS:START -->
+| Repository | Stars | Merged PRs |
+| --- | ---: | ---: |
+| [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1437 | 1 |
+| [ishepard/pydriller](https://github.com/ishepard/pydriller) | 981 | 1 |
+| [mauricioaniche/ck](https://github.com/mauricioaniche/ck) | 465 | 1 |
+| [NullVoxPopuli/disk-perf-git-and-pnpm](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm) | 152 | 1 |
+| [dagster-io/hooli-data-eng-pipelines](https://github.com/dagster-io/hooli-data-eng-pipelines) | 30 | 1 |
+| [lee-taejun/AutoMetric](https://github.com/lee-taejun/AutoMetric) | 4 | 1 |
+| [Web-Scraping-Elixir/WebScraping](https://github.com/Web-Scraping-Elixir/WebScraping) | 1 | 2 |
+| [UTFome/UTFome-Backend](https://github.com/UTFome/UTFome-Backend) | 0 | 2 |
+| [UTFome/UTFome-Frontend](https://github.com/UTFome/UTFome-Frontend) | 0 | 12 |
+<!-- OSS-CONTRIBUTIONS:END -->
+
 ## Technical stack
 
 ### Programming, scripting & markup
@@ -156,7 +172,7 @@ My interests include software engineering, machine learning, distributed systems
   <img alt="Recent contribution summary" src="profile/analytics.svg" width="800">
 </p>
 
-<details>
+<details open>
 <summary>Contribution snake animation</summary>
 
 <picture>
