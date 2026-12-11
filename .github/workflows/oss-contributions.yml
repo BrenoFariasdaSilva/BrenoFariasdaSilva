@@ -2,8 +2,8 @@ name: Update OSS contributions
 on:
   workflow_dispatch:
   schedule:
-    # Weekly on Monday at 06:17 UTC; GitHub schedules use UTC and may be delayed.
-    - cron: '17 6 * * 1'
+    # Daily at midnight UTC; GitHub schedules may be delayed.
+    - cron: '0 0 * * *'
 permissions:
   contents: write
 concurrency:
