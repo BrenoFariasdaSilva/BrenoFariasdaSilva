@@ -163,6 +163,12 @@ My interests include software engineering, machine learning, distributed systems
   <img alt="Top repository languages" src="profile/top-languages.svg" width="400">
 </p>
 
+### GitHub Wrapped
+
+<p align="center">
+  <a href="https://github.com/BrenoFariasdaSilva/GitHub-Wrapped"><img alt="GitHub Wrapped" src="https://raw.githubusercontent.com/BrenoFariasdaSilva/BrenoFariasdaSilva/wrapped-cards/profile/github-wrapped.svg" width="800"></a>
+</p>
+
 ### Contribution activity
 
 <p align="center">
