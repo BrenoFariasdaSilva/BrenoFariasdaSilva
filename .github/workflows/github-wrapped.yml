@@ -1,0 +1,99 @@
+name: Generate GitHub Wrapped Card
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 6 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/github-wrapped.yml']
+  pull_request:
+    paths: ['.github/workflows/github-wrapped.yml']
+permissions:
+  contents: read
+jobs:
+  validate:
+    name: Validate Wrapped generator
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: BrenoFariasdaSilva/GitHub-Wrapped
+          ref: a727f1475cc015a8058a190c24b47b9279036fa9
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: '22'
+      - run: node --test tests/stats.test.mjs tests/card.test.mjs
+  generate:
+    name: Publish Wrapped card
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: github-wrapped-card
+      cancel-in-progress: false
+    steps:
+      - name: Checkout pinned Wrapped source
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: BrenoFariasdaSilva/GitHub-Wrapped
+          ref: a727f1475cc015a8058a190c24b47b9279036fa9
+          path: wrapped-source
+          persist-credentials: false
+      - name: Checkout card output branch
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: wrapped-cards
+          path: wrapped-output
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: '22'
+      - name: Generate current-year Wrapped card
+        env:
+          GITHUB_TOKEN: ${{ secrets.WRAPPED_PUBLIC_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: |
+          node --input-type=module <<'EOF'
+          import { mkdirSync, writeFileSync } from 'node:fs';
+          import { createProvider } from './wrapped-source/server/github.mjs';
+          import { cardSvg } from './wrapped-source/shared/card.mjs';
+          const username = process.env.PROFILE_USER;
+          const year = new Date().getUTCFullYear();
+          if (!process.env.GITHUB_TOKEN || !username) throw new Error('Missing credential or username.');
+          const stats = await createProvider()(username, year);
+          if (stats.demo || stats.year !== year || stats.profile.login.toLowerCase() !== username.toLowerCase()) {
+            throw new Error('Unexpected profile statistics.');
+          }
+          const svg = cardSvg(stats, 'bento', 'graphite', 'embed');
+          mkdirSync('wrapped-output/profile', { recursive: true });
+          writeFileSync('wrapped-output/profile/github-wrapped.svg', svg, 'utf8');
+          EOF
+      - name: Validate SVG before publication
+        run: |
+          python3 - <<'PY'
+          import datetime, os, xml.etree.ElementTree as ET
+          root = ET.parse('wrapped-output/profile/github-wrapped.svg').getroot()
+          year = datetime.datetime.now(datetime.timezone.utc).year
+          assert root.tag == '{http://www.w3.org/2000/svg}svg'
+          assert (root.get('width'), root.get('height')) == ('1200', '630')
+          assert root.get('aria-label', '').lower() == f"{os.environ['GITHUB_REPOSITORY_OWNER']} {year} Git Wrapped card".lower()
+          assert 'DEMO DATA' not in ' '.join(root.itertext())
+          for element in root.iter():
+              assert element.tag.rsplit('}', 1)[-1] not in ('script', 'foreignObject', 'image')
+              assert not any(key.rsplit('}', 1)[-1].lower().startswith('on') for key in element.attrib)
+          PY
+      - name: Publish generated card
+        working-directory: wrapped-output
+        run: |
+          test "$(git branch --show-current)" = wrapped-cards
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- profile/github-wrapped.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore(profile): refresh GitHub Wrapped card'
+            git push origin HEAD:refs/heads/wrapped-cards
+          fi
