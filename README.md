@@ -57,8 +57,8 @@ My interests include software engineering, machine learning, distributed systems
 <!-- OSS-CONTRIBUTIONS:START -->
 | Repository | Stars | Merged PRs |
 | --- | ---: | ---: |
-| [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1437 | 1 |
-| [ishepard/pydriller](https://github.com/ishepard/pydriller) | 981 | 1 |
+| [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1436 | 1 |
+| [ishepard/pydriller](https://github.com/ishepard/pydriller) | 982 | 1 |
 | [mauricioaniche/ck](https://github.com/mauricioaniche/ck) | 465 | 1 |
 | [NullVoxPopuli/disk-perf-git-and-pnpm](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm) | 152 | 1 |
 | [dagster-io/hooli-data-eng-pipelines](https://github.com/dagster-io/hooli-data-eng-pipelines) | 30 | 1 |
