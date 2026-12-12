@@ -227,14 +227,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-2. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #30](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/30)
-3. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #30](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/30)
-4. Updated issue [BrenoFariasdaSilva/DDoS-Detector #29](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/29)
-5. Opened issue [BrenoFariasdaSilva/DDoS-Detector #29](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/29)
-6. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #28](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/28)
-7. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #28](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/28)
-8. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
+1. Pushed to [BrenoFariasdaSilva/GitHub-Wrapped](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped)
+2. Pushed to [BrenoFariasdaSilva/disk-perf-git-and-pnpm](https://github.com/BrenoFariasdaSilva/disk-perf-git-and-pnpm)
+3. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+4. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #46](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/46)
+5. Closed issue [BrenoFariasdaSilva/DDoS-Detector #45](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/45)
+6. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #46](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/46)
+7. Updated issue [BrenoFariasdaSilva/DDoS-Detector #45](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/45)
+8. Opened issue [BrenoFariasdaSilva/DDoS-Detector #45](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/45)
 <!--END_SECTION:activity-->
 
 ## LeetCode
