@@ -227,14 +227,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [BrenoFariasdaSilva/GitHub-Wrapped](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped)
-2. Pushed to [BrenoFariasdaSilva/disk-perf-git-and-pnpm](https://github.com/BrenoFariasdaSilva/disk-perf-git-and-pnpm)
-3. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-4. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #46](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/46)
-5. Closed issue [BrenoFariasdaSilva/DDoS-Detector #45](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/45)
-6. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #46](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/46)
-7. Updated issue [BrenoFariasdaSilva/DDoS-Detector #45](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/45)
-8. Opened issue [BrenoFariasdaSilva/DDoS-Detector #45](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/45)
+1. Pushed to [BrenoFariasdaSilva/codex-reset](https://github.com/BrenoFariasdaSilva/codex-reset)
+2. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+3. Pushed to [BrenoFariasdaSilva/GitHub-Wrapped](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped)
+4. Pushed to [BrenoFariasdaSilva/Template-Project](https://github.com/BrenoFariasdaSilva/Template-Project)
+5. Pushed to [BrenoFariasdaSilva/disk-perf-git-and-pnpm](https://github.com/BrenoFariasdaSilva/disk-perf-git-and-pnpm)
+6. Closed issue [BrenoFariasdaSilva/DDoS-Detector #53](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/53)
+7. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #54](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/54)
+8. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #54](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/54)
 <!--END_SECTION:activity-->
 
 ## LeetCode
