@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Breno Farias&#39; GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 296, Total Commits  : 17360, Total PRs: 110, Total Issues: 87, Contributed to (last year): 6</desc>
+        <desc id="descId">Total Stars Earned: 296, Total Commits  : 17372, Total PRs: 115, Total Issues: 91, Contributed to (last year): 6</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 34.26948291311188;
+        stroke-dashoffset: 33.15669292668484;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >110</text>
+      >115</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >87</text>
+      >91</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
