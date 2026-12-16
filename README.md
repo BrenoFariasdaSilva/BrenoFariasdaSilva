@@ -227,14 +227,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-2. Pushed to [BrenoFariasdaSilva/spartan](https://github.com/BrenoFariasdaSilva/spartan)
-3. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #76](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/76)
-4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #76](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/76)
-5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #75](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/75)
-6. Opened issue [BrenoFariasdaSilva/DDoS-Detector #75](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/75)
-7. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #74](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/74)
-8. Closed issue [BrenoFariasdaSilva/DDoS-Detector #73](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/73)
+1. Pushed to [BrenoFariasdaSilva/rustyfiles](https://github.com/BrenoFariasdaSilva/rustyfiles)
+2. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+3. Pushed to [BrenoFariasdaSilva/spartan](https://github.com/BrenoFariasdaSilva/spartan)
+4. Pushed to [BrenoFariasdaSilva/disk-perf-git-and-pnpm](https://github.com/BrenoFariasdaSilva/disk-perf-git-and-pnpm)
+5. Pushed to [BrenoFariasdaSilva/Python](https://github.com/BrenoFariasdaSilva/Python)
+6. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #76](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/76)
+7. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #76](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/76)
+8. Updated issue [BrenoFariasdaSilva/DDoS-Detector #75](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/75)
 <!--END_SECTION:activity-->
 
 ## LeetCode
