@@ -227,14 +227,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
-2. Pushed to [BrenoFariasdaSilva/rustyfiles](https://github.com/BrenoFariasdaSilva/rustyfiles)
-3. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-4. Pushed to [BrenoFariasdaSilva/spartan](https://github.com/BrenoFariasdaSilva/spartan)
-5. Pushed to [BrenoFariasdaSilva/disk-perf-git-and-pnpm](https://github.com/BrenoFariasdaSilva/disk-perf-git-and-pnpm)
-6. Pushed to [BrenoFariasdaSilva/Python](https://github.com/BrenoFariasdaSilva/Python)
-7. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #76](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/76)
-8. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #76](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/76)
+1. Opened issue [boyso/codex-reset #15](https://github.com/boyso/codex-reset/issues/15)
+2. Closed issue [BrenoFariasdaSilva/codex-reset #16](https://github.com/BrenoFariasdaSilva/codex-reset/issues/16)
+3. Updated pull request [BrenoFariasdaSilva/codex-reset #17](https://github.com/BrenoFariasdaSilva/codex-reset/pull/17)
+4. Opened pull request [BrenoFariasdaSilva/codex-reset #17](https://github.com/BrenoFariasdaSilva/codex-reset/pull/17)
+5. Created issue discussion [BrenoFariasdaSilva/codex-reset #16](https://github.com/BrenoFariasdaSilva/codex-reset/issues/16)
+6. Updated issue [BrenoFariasdaSilva/codex-reset #16](https://github.com/BrenoFariasdaSilva/codex-reset/issues/16)
+7. Opened issue [BrenoFariasdaSilva/codex-reset #16](https://github.com/BrenoFariasdaSilva/codex-reset/issues/16)
+8. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
 <!--END_SECTION:activity-->
 
 ## LeetCode
