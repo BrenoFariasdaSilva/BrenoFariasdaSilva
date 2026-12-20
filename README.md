@@ -228,14 +228,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Opened issue [boyso/codex-reset #15](https://github.com/boyso/codex-reset/issues/15)
-2. Closed issue [BrenoFariasdaSilva/codex-reset #16](https://github.com/BrenoFariasdaSilva/codex-reset/issues/16)
-3. Updated pull request [BrenoFariasdaSilva/codex-reset #17](https://github.com/BrenoFariasdaSilva/codex-reset/pull/17)
-4. Opened pull request [BrenoFariasdaSilva/codex-reset #17](https://github.com/BrenoFariasdaSilva/codex-reset/pull/17)
-5. Created issue discussion [BrenoFariasdaSilva/codex-reset #16](https://github.com/BrenoFariasdaSilva/codex-reset/issues/16)
-6. Updated issue [BrenoFariasdaSilva/codex-reset #16](https://github.com/BrenoFariasdaSilva/codex-reset/issues/16)
-7. Opened issue [BrenoFariasdaSilva/codex-reset #16](https://github.com/BrenoFariasdaSilva/codex-reset/issues/16)
-8. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
+1. Created issue discussion [BrenoFariasdaSilva/codex-reset #25](https://github.com/BrenoFariasdaSilva/codex-reset/issues/25)
+2. Opened pull request [boyso/codex-reset #24](https://github.com/boyso/codex-reset/pull/24)
+3. Opened issue [boyso/codex-reset #23](https://github.com/boyso/codex-reset/issues/23)
+4. Updated pull request [BrenoFariasdaSilva/codex-reset #25](https://github.com/BrenoFariasdaSilva/codex-reset/pull/25)
+5. Closed issue [BrenoFariasdaSilva/codex-reset #24](https://github.com/BrenoFariasdaSilva/codex-reset/issues/24)
+6. Opened pull request [BrenoFariasdaSilva/codex-reset #25](https://github.com/BrenoFariasdaSilva/codex-reset/pull/25)
+7. Updated issue [BrenoFariasdaSilva/codex-reset #24](https://github.com/BrenoFariasdaSilva/codex-reset/issues/24)
+8. Opened issue [BrenoFariasdaSilva/codex-reset #24](https://github.com/BrenoFariasdaSilva/codex-reset/issues/24)
 <!--END_SECTION:activity-->
 
 ## LeetCode
