@@ -228,14 +228,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Created issue discussion [BrenoFariasdaSilva/codex-reset #25](https://github.com/BrenoFariasdaSilva/codex-reset/issues/25)
-2. Opened pull request [boyso/codex-reset #24](https://github.com/boyso/codex-reset/pull/24)
-3. Opened issue [boyso/codex-reset #23](https://github.com/boyso/codex-reset/issues/23)
-4. Updated pull request [BrenoFariasdaSilva/codex-reset #25](https://github.com/BrenoFariasdaSilva/codex-reset/pull/25)
-5. Closed issue [BrenoFariasdaSilva/codex-reset #24](https://github.com/BrenoFariasdaSilva/codex-reset/issues/24)
-6. Opened pull request [BrenoFariasdaSilva/codex-reset #25](https://github.com/BrenoFariasdaSilva/codex-reset/pull/25)
-7. Updated issue [BrenoFariasdaSilva/codex-reset #24](https://github.com/BrenoFariasdaSilva/codex-reset/issues/24)
-8. Opened issue [BrenoFariasdaSilva/codex-reset #24](https://github.com/BrenoFariasdaSilva/codex-reset/issues/24)
+1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #112](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/112)
+2. Closed issue [BrenoFariasdaSilva/DDoS-Detector #111](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/111)
+3. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #112](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/112)
+5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #111](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/111)
+6. Opened issue [BrenoFariasdaSilva/DDoS-Detector #111](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/111)
+7. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #110](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/110)
+8. Closed issue [BrenoFariasdaSilva/DDoS-Detector #109](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/109)
 <!--END_SECTION:activity-->
 
 ## LeetCode
