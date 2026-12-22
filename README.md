@@ -228,14 +228,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #112](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/112)
-2. Closed issue [BrenoFariasdaSilva/DDoS-Detector #111](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/111)
-3. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #112](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/112)
-5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #111](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/111)
-6. Opened issue [BrenoFariasdaSilva/DDoS-Detector #111](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/111)
-7. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #110](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/110)
-8. Closed issue [BrenoFariasdaSilva/DDoS-Detector #109](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/109)
+1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #180](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/180)
+2. Closed issue [BrenoFariasdaSilva/DDoS-Detector #179](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/179)
+3. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #180](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/180)
+4. Updated issue [BrenoFariasdaSilva/DDoS-Detector #179](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/179)
+5. Opened issue [BrenoFariasdaSilva/DDoS-Detector #179](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/179)
+6. Pushed to [BrenoFariasdaSilva/GitHub-Wrapped](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped)
+7. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+8. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #178](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/178)
 <!--END_SECTION:activity-->
 
 ## LeetCode
