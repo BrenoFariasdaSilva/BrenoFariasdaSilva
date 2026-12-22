@@ -57,10 +57,10 @@ My interests include software engineering, machine learning, distributed systems
 <!-- OSS-CONTRIBUTIONS:START -->
 | Repository | Stars | Merged PRs |
 | --- | ---: | ---: |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 106656 | 2 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 107754 | 2 |
 | [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1439 | 1 |
 | [ishepard/pydriller](https://github.com/ishepard/pydriller) | 983 | 1 |
-| [mauricioaniche/ck](https://github.com/mauricioaniche/ck) | 466 | 1 |
+| [mauricioaniche/ck](https://github.com/mauricioaniche/ck) | 465 | 1 |
 | [NullVoxPopuli/disk-perf-git-and-pnpm](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm) | 153 | 1 |
 | [dagster-io/hooli-data-eng-pipelines](https://github.com/dagster-io/hooli-data-eng-pipelines) | 30 | 1 |
 | [lee-taejun/AutoMetric](https://github.com/lee-taejun/AutoMetric) | 4 | 1 |
