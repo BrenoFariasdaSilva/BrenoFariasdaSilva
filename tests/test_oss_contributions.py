@@ -8,8 +8,8 @@ oss = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(oss)
 
 
-def pr(name, stars, owner='other', author=oss.USER, private=False, merged='2026-01-01'):
-    return {'mergedAt': merged, 'author': {'login': author}, 'repository':
+def pr(name, stars, owner='other', author=oss.USER, private=False, state='MERGED', number=1):
+    return {'state': state, 'number': number, 'url': f'https://github.com/{name}/pull/{number}', 'author': {'login': author}, 'repository':
             {'nameWithOwner': name, 'url': 'https://github.com/' + name,
              'isPrivate': private, 'stargazerCount': stars, 'owner': {'login': owner}}}
 
@@ -20,9 +20,9 @@ class ContributionsTests(unittest.TestCase):
             {'user': {'pullRequests': {'nodes': [pr('other/Zed', 5), pr('other/a', 5),
                                                pr(oss.USER + '/owned', 99, owner=oss.USER),
                                                pr('other/private', 99, private=True),
-                                               pr('other/open', 99, merged=None)],
+                                               pr('other/open', 99, state='OPEN')],
                                        'pageInfo': {'hasNextPage': True, 'endCursor': 'next'}}}},
-            {'user': {'pullRequests': {'nodes': [pr('other/a', 5), pr('other/low', 1)],
+            {'user': {'pullRequests': {'nodes': [pr('other/a', 5, number=2, state='CLOSED'), pr('other/low', 1), pr('other/a', 5)],
                                        'pageInfo': {'hasNextPage': False, 'endCursor': None}}}},
         ]
         calls = []
@@ -31,8 +31,8 @@ class ContributionsTests(unittest.TestCase):
             return pages[len(calls) - 1]
         result = oss.repositories('token', fetch=fetch)
         self.assertEqual(calls, [None, 'next'])
-        self.assertEqual([(row['name'], row['count']) for row in result],
-                         [('other/a', 2), ('other/Zed', 1), ('other/low', 1)])
+        self.assertEqual([(row['name'], sum(len(row[state]) for state in ('MERGED', 'OPEN', 'CLOSED'))) for row in result],
+                         [('other/open', 1), ('other/a', 2), ('other/Zed', 1), ('other/low', 1)])
 
     def test_failed_or_bad_pagination_cannot_return_partial_results(self):
         page = {'user': {'pullRequests': {'nodes': [pr('other/repo', 1)],
@@ -43,9 +43,17 @@ class ContributionsTests(unittest.TestCase):
             oss.repositories('token', fetch=lambda *_: (_ for _ in ()).throw(RuntimeError('rate limit')))
 
     def test_render_empty_and_markdown(self):
-        self.assertIn('No qualifying merged', oss.render([]))
-        self.assertIn(r'other/a\|b', oss.render([{'name': 'other/a|b', 'url': 'https://github.com/other/a',
-                                                 'stars': 1, 'count': 2}]))
+        self.assertIn('No qualifying pull requests', oss.render([]))
+        nodes = [pr('other/a', 5, number=3), pr('other/a', 5, number=1),
+                 pr('other/a', 5, number=2, state='OPEN'),
+                 pr('other/a', 5, number=4, state='CLOSED'),
+                 pr('other/b', 1, state='CLOSED')]
+        page = {'user': {'pullRequests': {'nodes': nodes,
+                'pageInfo': {'hasNextPage': False, 'endCursor': None}}}}
+        output = oss.render(oss.repositories('token', fetch=lambda *_: page))
+        self.assertIn('| Merged PRs | Open PRs | Closed (Unmerged) PRs |', output)
+        self.assertIn('| [#1](https://github.com/other/a/pull/1), [#3](https://github.com/other/a/pull/3) | [#2](https://github.com/other/a/pull/2) | [#4](https://github.com/other/a/pull/4) |', output)
+        self.assertIn('| — | — | [#1](https://github.com/other/b/pull/1) |', output)
 
     def test_section_placement_move_idempotence_and_safety(self):
         base = '# Profile\n\n## Selected projects\n\n### Group\n\n- project\n\n## Next\n\ncontent\n'
