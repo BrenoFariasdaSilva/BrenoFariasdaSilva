@@ -1,4 +1,5 @@
 """Refresh public pull requests in repositories owned by others."""
+from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
@@ -111,38 +112,67 @@ def render_summary(repos):
 
     pr_label = 'pull request' if total == 1 else 'pull requests'
     repo_label = 'repository' if len(repos) == 1 else 'repositories'
-    return (
-        f"**{total:,} {pr_label} across {len(repos):,} {repo_label}**"
-        f"\\n\\n"
-        f"- :purple_circle: Merged: **{totals['MERGED']:,}**"
-        f"\\n- :green_circle: Open: **{totals['OPEN']:,}**"
-        f"\\n- :white_circle: Draft: **{totals['DRAFT']:,}**"
-        f"\\n- :red_circle: Closed (unmerged): **{totals['CLOSED']:,}**"
-        f"\\n- Merge rate (resolved PRs): **{rate}**"
-    )
+
+    lines = [
+        f"**{total:,} {pr_label} across {len(repos):,} {repo_label}**",
+        "",
+        f"- :purple_circle: Merged: **{totals['MERGED']:,}**",
+        f"- :green_circle: Open: **{totals['OPEN']:,}**",
+        f"- :white_circle: Draft: **{totals['DRAFT']:,}**",
+        f"- :red_circle: Closed (unmerged): **{totals['CLOSED']:,}**",
+        f"- Merge rate (resolved PRs): **{rate}**",
+    ]
+    return chr(10).join(lines)
 
 
-def render(repos):
+def render(repos, updated_on=None):
+    if updated_on is None:
+        updated_on = datetime.now(timezone.utc).date()
+
+    footer = f"*Last updated: {updated_on.isoformat()} (UTC)*"
+
     if not repos:
-        return 'No qualifying pull requests in public repositories owned by others.'
-    lines = ['| Repository | Stars | Merged PRs | Open PRs | Draft PRs | Closed (Unmerged) PRs |',
-             '| --- | ---: | --- | --- | --- | --- |']
+        return (chr(10) * 2).join([
+            'No qualifying pull requests in public repositories owned by others.',
+            footer,
+        ])
+
+    lines = [
+        '| Repository | Stars | Merged PRs | Open PRs | Draft PRs | Closed (Unmerged) PRs |',
+        '| --- | ---: | --- | --- | --- | --- |',
+    ]
+
     for repo in repos:
         cells = []
+
         for state in STATES:
-            links = ', '.join(f"[#{number}]({url})"
-                              for number, url in sorted(repo[state].items()))
-            cells.append(
-                f"**{len(repo[state]):,}**: {links}" if links else '—'
+            links = ', '.join(
+                f"[#{number}]({url})"
+                for number, url in sorted(repo[state].items())
             )
-        lines.append(f"| [{repo['name']}]({repo['url']}) | {repo['stars']:,} | " +
-                     ' | '.join(cells) + ' |')
+
+            cells.append(
+                f"**{len(repo[state]):,}**: {links}"
+                if links else chr(8212)
+            )
+
+        lines.append(
+            f"| [{repo['name']}]({repo['url']}) | {repo['stars']:,} | "
+            + ' | '.join(cells) + ' |'
+        )
+
     totals = contribution_totals(repos)
     total_cells = ' | '.join(
         f"**{totals[state]:,}**" for state in STATES
     )
-    lines.append(f"| **Total** | — | {total_cells} |")
-    return render_summary(repos) + '\\n\\n' + '\\n'.join(lines)
+
+    lines.append(f"| **Total** | {chr(8212)} | {total_cells} |")
+
+    return (chr(10) * 2).join([
+        render_summary(repos),
+        chr(10).join(lines),
+        footer,
+    ])
 
 
 def update_readme(text, content):
