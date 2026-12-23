@@ -104,7 +104,9 @@ class ContributionsTests(unittest.TestCase):
         self.assertIn('draft: 1', summary)
         self.assertIn('closed unmerged: 1', summary)
         self.assertIn('75.0%', summary)
-        self.assertIn('(assets/oss-contributions.svg)', summary)
+        self.assertIn('src="assets/oss-contributions.svg"', summary)
+        self.assertTrue(summary.startswith('<p align="center">'))
+        self.assertTrue(summary.endswith('</p>'))
 
     def test_merge_rate_without_resolved_pull_requests(self):
         rows = [{
@@ -177,9 +179,9 @@ class ContributionsTests(unittest.TestCase):
 
         lines = output.splitlines()
 
-        self.assertTrue(lines[0].startswith('!['))
+        self.assertTrue(lines[0].startswith('<p align="center">'))
         self.assertTrue(
-            lines[0].endswith('(assets/oss-contributions.svg)')
+            lines[0].endswith(' /></p>')
         )
         self.assertIn('4 pull requests', lines[0])
         self.assertIn('50.0%', lines[0])
@@ -450,7 +452,7 @@ class ContributionsTests(unittest.TestCase):
         )
 
         self.assertEqual(
-            output.count('](assets/oss-contributions.svg)'),
+            output.count('src="assets/oss-contributions.svg"'),
             1,
         )
 
@@ -467,6 +469,34 @@ class ContributionsTests(unittest.TestCase):
 
         self.assertNotIn(':purple_circle:', output)
         self.assertNotIn(chr(92) + 'n', output)
+
+
+    def test_statistics_card_is_centered_and_accessible(self):
+        from xml.etree import ElementTree
+
+        summary = oss.render_summary([])
+        paragraph = ElementTree.fromstring(summary)
+
+        self.assertEqual(paragraph.tag, 'p')
+        self.assertEqual(paragraph.attrib.get('align'), 'center')
+
+        images = paragraph.findall('img')
+        self.assertEqual(len(images), 1)
+
+        image = images[0]
+
+        self.assertEqual(
+            image.attrib.get('src'),
+            'assets/oss-contributions.svg',
+        )
+
+        alt = image.attrib.get('alt', '')
+        self.assertIn('0 pull requests', alt)
+        self.assertIn('0 repositories', alt)
+        self.assertIn('N/A', alt)
+
+        self.assertEqual(summary, oss.render_summary([]))
+        self.assertNotIn(chr(92) + 'n', summary)
 
     def test_section_placement_move_idempotence_and_safety(self):
         base = '# Profile\n\n## Selected projects\n\n### Group\n\n- project\n\n## Next\n\ncontent\n'

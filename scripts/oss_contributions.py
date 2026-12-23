@@ -151,7 +151,11 @@ def render_summary(repos):
         f"closed unmerged: {totals['CLOSED']:,}."
     )
 
-    return f"![{alt}]({CARD_RELATIVE})"
+    return (
+        '<p align="center">'
+        f'<img src="{CARD_RELATIVE}" alt="{escape(alt, {chr(34): "&quot;"})}" />'
+        '</p>'
+    )
 
 
 def render_summary_svg(repos):
