@@ -1,4 +1,4 @@
-"""Refresh public, merged pull requests in repositories owned by others."""
+"""Refresh public pull requests in repositories owned by others."""
 import json
 import os
 from pathlib import Path
@@ -12,10 +12,12 @@ START = '<!-- OSS-CONTRIBUTIONS:START -->'
 END = '<!-- OSS-CONTRIBUTIONS:END -->'
 QUERY = '''query($login: String!, $after: String) {
   user(login: $login) {
-    pullRequests(first: 100, after: $after, states: MERGED) {
+    pullRequests(first: 100, after: $after, states: [MERGED, OPEN, CLOSED]) {
       pageInfo { hasNextPage endCursor }
       nodes {
-        mergedAt
+        state
+        number
+        url
         author { login }
         repository { nameWithOwner url isPrivate stargazerCount owner { login } }
       }
@@ -44,11 +46,12 @@ def repositories(token, user=USER, fetch=graphql):
     counts = {}
     cursor = None
     seen = set()
+    seen_prs = set()
     while True:
         connection = fetch(QUERY, {'login': user, 'after': cursor}, token)['user']['pullRequests']
         for pr in connection['nodes']:
             repo = pr['repository']
-            if (pr['mergedAt'] is None or pr['author']['login'].casefold() != user.casefold()
+            if (not pr['author'] or pr['author']['login'].casefold() != user.casefold()
                     or repo is None or repo['isPrivate']
                     or repo['owner']['login'].casefold() == user.casefold()):
                 continue
@@ -58,11 +61,20 @@ def repositories(token, user=USER, fetch=graphql):
             if not isinstance(repo['stargazerCount'], int) or repo['stargazerCount'] < 0:
                 raise ValueError('Invalid star count for ' + name)
             key = name.casefold()
-            if key in counts:
-                counts[key]['count'] += 1
-            else:
-                counts[key] = {'name': name, 'url': repo['url'],
-                               'stars': repo['stargazerCount'], 'count': 1}
+            state = pr['state']
+            number = pr['number']
+            if state not in ('MERGED', 'OPEN', 'CLOSED') or type(number) is not int or number < 1:
+                raise ValueError('Invalid pull request metadata')
+            if pr['url'].casefold() != f"https://github.com/{name}/pull/{number}".casefold():
+                raise ValueError('Invalid pull request URL')
+            identity = (key, number)
+            if identity in seen_prs:
+                continue
+            seen_prs.add(identity)
+            row = counts.setdefault(key, {'name': name, 'url': repo['url'],
+                                          'stars': repo['stargazerCount'],
+                                          'MERGED': {}, 'OPEN': {}, 'CLOSED': {}})
+            row[state][number] = pr['url']
         page = connection['pageInfo']
         if not page['hasNextPage']:
             break
@@ -75,11 +87,17 @@ def repositories(token, user=USER, fetch=graphql):
 
 def render(repos):
     if not repos:
-        return 'No qualifying merged pull requests in public repositories owned by others.'
-    lines = ['| Repository | Stars | Merged PRs |', '| --- | ---: | ---: |']
+        return 'No qualifying pull requests in public repositories owned by others.'
+    lines = ['| Repository | Stars | Merged PRs | Open PRs | Closed (Unmerged) PRs |',
+             '| --- | ---: | --- | --- | --- |']
     for repo in repos:
-        name = repo['name'].replace('\\', '\\\\').replace('|', '\\|').replace('[', '\\[').replace(']', '\\]')
-        lines.append(f"| [{name}]({repo['url']}) | {repo['stars']} | {repo['count']} |")
+        cells = []
+        for state in ('MERGED', 'OPEN', 'CLOSED'):
+            links = ', '.join(f"[#{number}]({url})"
+                              for number, url in sorted(repo[state].items()))
+            cells.append(links or '—')
+        lines.append(f"| [{repo['name']}]({repo['url']}) | {repo['stars']} | " +
+                     ' | '.join(cells) + ' |')
     return '\n'.join(lines)
 
 
