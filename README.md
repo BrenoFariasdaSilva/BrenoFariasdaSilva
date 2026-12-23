@@ -55,22 +55,16 @@ My interests include software engineering, machine learning, distributed systems
 ## OSS Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-**53 pull requests across 17 repositories**
-
-- :purple_circle: Merged: **25**
-- :green_circle: Open: **19**
-- :white_circle: Draft: **2**
-- :red_circle: Closed (unmerged): **7**
-- Merge rate (resolved PRs): **78.1%**
+![OSS contributions: 53 pull requests; 17 repositories; merge rate (resolved PRs): 78.1%; merged: 25; open: 19; draft: 2; closed unmerged: 7.](assets/oss-contributions.svg)
 
 | Repository | Stars | Merged PRs | Open PRs | Draft PRs | Closed (Unmerged) PRs |
 | --- | ---: | --- | --- | --- | --- |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 109,331 | **2**: [#60251](https://github.com/pingdotgg/t3code/pull/60251), [#60280](https://github.com/pingdotgg/t3code/pull/60280) | **3**: [#60371](https://github.com/pingdotgg/t3code/pull/60371), [#60402](https://github.com/pingdotgg/t3code/pull/60402), [#60537](https://github.com/pingdotgg/t3code/pull/60537) | — | — |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 109,341 | **2**: [#60251](https://github.com/pingdotgg/t3code/pull/60251), [#60280](https://github.com/pingdotgg/t3code/pull/60280) | **3**: [#60371](https://github.com/pingdotgg/t3code/pull/60371), [#60402](https://github.com/pingdotgg/t3code/pull/60402), [#60537](https://github.com/pingdotgg/t3code/pull/60537) | — | — |
 | [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | 23,243 | — | **1**: [#1501](https://github.com/k4yt3x/video2x/pull/1501) | — | — |
-| [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 19,478 | — | **2**: [#4164](https://github.com/gelenmedya/rustyfiles/pull/4164), [#4287](https://github.com/gelenmedya/rustyfiles/pull/4287) | — | — |
+| [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 19,485 | — | **2**: [#4164](https://github.com/gelenmedya/rustyfiles/pull/4164), [#4287](https://github.com/gelenmedya/rustyfiles/pull/4287) | — | — |
 | [gibbed/SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager) | 9,640 | — | **1**: [#646](https://github.com/gibbed/SteamAchievementManager/pull/646) | — | — |
 | [spartan-ng/spartan](https://github.com/spartan-ng/spartan) | 3,032 | — | **1**: [#1976](https://github.com/spartan-ng/spartan/pull/1976) | — | — |
-| [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) | 2,803 | **1**: [#30](https://github.com/cloudspannerecosystem/spannercg/pull/30) | — | — | — |
+| [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) | 2,809 | **1**: [#30](https://github.com/cloudspannerecosystem/spannercg/pull/30) | — | — | — |
 | [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1,439 | **1**: [#1080](https://github.com/okfn-brasil/querido-diario/pull/1080) | — | — | — |
 | [ishepard/pydriller](https://github.com/ishepard/pydriller) | 983 | **1**: [#299](https://github.com/ishepard/pydriller/pull/299) | — | — | — |
 | [mauricioaniche/ck](https://github.com/mauricioaniche/ck) | 465 | **1**: [#119](https://github.com/mauricioaniche/ck/pull/119) | **1**: [#120](https://github.com/mauricioaniche/ck/pull/120) | — | **3**: [#114](https://github.com/mauricioaniche/ck/pull/114), [#115](https://github.com/mauricioaniche/ck/pull/115), [#116](https://github.com/mauricioaniche/ck/pull/116) |

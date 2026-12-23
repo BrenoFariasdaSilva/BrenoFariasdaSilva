@@ -5,10 +5,13 @@ import os
 from pathlib import Path
 import re
 import urllib.request
+from xml.sax.saxutils import escape
 
 
 USER = 'BrenoFariasdaSilva'
 README = Path(__file__).resolve().parents[1] / 'README.md'
+CARD_RELATIVE = 'assets/oss-contributions.svg'
+CARD = README.parent / CARD_RELATIVE
 START = '<!-- OSS-CONTRIBUTIONS:START -->'
 END = '<!-- OSS-CONTRIBUTIONS:END -->'
 QUERY = '''query($login: String!, $after: String) {
@@ -101,28 +104,194 @@ def contribution_totals(repos):
     }
 
 
-def render_summary(repos):
+STATUS_STYLE = {
+    'MERGED': ('Merged', '#8957E5'),
+    'OPEN': ('Open', '#3FB950'),
+    'DRAFT': ('Draft', '#8B949E'),
+    'CLOSED': ('Closed (unmerged)', '#F85149'),
+}
+
+CARD_WIDTH = 768
+CARD_HEIGHT = 260
+BAR_X = 16
+BAR_Y = 87
+BAR_WIDTH = 736
+BAR_HEIGHT = 4
+
+
+def summary_metrics(repos):
     totals = contribution_totals(repos)
     total = sum(totals.values())
     resolved = totals['MERGED'] + totals['CLOSED']
-    rate = (
-        f"{totals['MERGED'] / resolved:.1%}"
-        if resolved else "N/A"
+
+    return {
+        'totals': totals,
+        'total': total,
+        'repositories': len(repos),
+        'merge_rate': (
+            f"{totals['MERGED'] / resolved:.1%}"
+            if resolved else 'N/A'
+        ),
+    }
+
+
+def render_summary(repos):
+    metrics = summary_metrics(repos)
+    totals = metrics['totals']
+
+    pr_label = 'pull request' if metrics['total'] == 1 else 'pull requests'
+    repo_label = 'repository' if metrics['repositories'] == 1 else 'repositories'
+    alt = (
+        f"OSS contributions: {metrics['total']:,} {pr_label}; "
+        f"{metrics['repositories']:,} {repo_label}; "
+        f"merge rate (resolved PRs): {metrics['merge_rate']}; "
+        f"merged: {totals['MERGED']:,}; "
+        f"open: {totals['OPEN']:,}; "
+        f"draft: {totals['DRAFT']:,}; "
+        f"closed unmerged: {totals['CLOSED']:,}."
     )
 
-    pr_label = 'pull request' if total == 1 else 'pull requests'
-    repo_label = 'repository' if len(repos) == 1 else 'repositories'
+    return f"![{alt}]({CARD_RELATIVE})"
+
+
+def render_summary_svg(repos):
+    metrics = summary_metrics(repos)
+    totals = metrics['totals']
+    total = metrics['total']
+
+    def text(x, y, value, size=14, color='#E6E6E6',
+             weight=400, anchor='start', element_id=None):
+        identifier = f' id="{element_id}"' if element_id else ''
+        return (
+            f'<text{identifier} x="{x}" y="{y}" '
+            f'font-size="{size}" font-weight="{weight}" '
+            f'fill="{color}" text-anchor="{anchor}">'
+            f'{escape(str(value))}</text>'
+        )
+
+    description = (
+        f"{total:,} pull requests across "
+        f"{metrics['repositories']:,} repositories. "
+        f"Merge rate among resolved pull requests: "
+        f"{metrics['merge_rate']}. "
+        + '; '.join(
+            f"{STATUS_STYLE[state][0]}: {totals[state]:,}"
+            for state in STATES
+        )
+        + '.'
+    )
 
     lines = [
-        f"**{total:,} {pr_label} across {len(repos):,} {repo_label}**",
-        "",
-        f"- :purple_circle: Merged: **{totals['MERGED']:,}**",
-        f"- :green_circle: Open: **{totals['OPEN']:,}**",
-        f"- :white_circle: Draft: **{totals['DRAFT']:,}**",
-        f"- :red_circle: Closed (unmerged): **{totals['CLOSED']:,}**",
-        f"- Merge rate (resolved PRs): **{rate}**",
+        '<svg xmlns="http://www.w3.org/2000/svg" '
+        f'width="{CARD_WIDTH}" height="{CARD_HEIGHT}" '
+        f'viewBox="0 0 {CARD_WIDTH} {CARD_HEIGHT}" '
+        'role="img" aria-labelledby="title description">',
+        '<title id="title">OSS contribution statistics</title>',
+        f'<desc id="description">{escape(description)}</desc>',
+        '<defs>',
+        '<clipPath id="distribution-clip">',
+        f'<rect x="{BAR_X}" y="{BAR_Y}" '
+        f'width="{BAR_WIDTH}" height="{BAR_HEIGHT}" rx="2"/>',
+        '</clipPath>',
+        '</defs>',
+        '<rect x="0.5" y="0.5" width="767" height="259" '
+        'rx="15" fill="#1B1B1B" stroke="#3D3D3D"/>',
+        '<g font-family="Arial, Helvetica, sans-serif">',
     ]
-    return chr(10).join(lines)
+
+    headline_metrics = [
+        (16, 'Total PRs', f"{total:,}", 'total-prs'),
+        (
+            264,
+            'Repositories',
+            f"{metrics['repositories']:,}",
+            'repositories',
+        ),
+        (
+            512,
+            'Merge rate',
+            metrics['merge_rate'],
+            'merge-rate',
+        ),
+    ]
+
+    for x, label, value, identifier in headline_metrics:
+        lines.append(
+            text(x, 30, label, 14, '#C9C9C9')
+        )
+        lines.append(
+            text(x, 68, value, 24, '#E6E6E6', 700,
+                 element_id=identifier)
+        )
+
+    # A neutral track remains visible for an empty dataset.
+    lines.append(
+        f'<rect x="{BAR_X}" y="{BAR_Y}" '
+        f'width="{BAR_WIDTH}" height="{BAR_HEIGHT}" '
+        'rx="2" fill="#3D3D3D"/>'
+    )
+
+    lines.append(
+        '<g id="distribution" clip-path="url(#distribution-clip)">'
+    )
+
+    if total:
+        cumulative = 0
+
+        for state in STATES:
+            count = totals[state]
+
+            if not count:
+                continue
+
+            left = BAR_X + BAR_WIDTH * cumulative / total
+            cumulative += count
+            right = BAR_X + BAR_WIDTH * cumulative / total
+
+            lines.append(
+                f'<rect id="bar-{state.lower()}" '
+                f'x="{left:.6f}" y="{BAR_Y}" '
+                f'width="{right - left:.6f}" '
+                f'height="{BAR_HEIGHT}" '
+                f'fill="{STATUS_STYLE[state][1]}"/>'
+            )
+
+    lines.append('</g>')
+
+    for index, state in enumerate(STATES):
+        label, color = STATUS_STYLE[state]
+        count = totals[state]
+        percentage = count / total if total else 0.0
+        y = 117 + index * 38
+
+        lines.append(
+            f'<circle cx="21" cy="{y - 5}" '
+            f'r="5" fill="{color}"/>'
+        )
+
+        lines.append(
+            text(34, y, label, 15)
+        )
+
+        lines.append(
+            text(
+                706, y, f"{count:,}", 15,
+                '#E6E6E6', 700, 'end',
+                f"count-{state.lower()}",
+            )
+        )
+
+        lines.append(
+            text(
+                752, y, f"{percentage:.1%}", 13,
+                '#C9C9C9', 400, 'end',
+                f"percentage-{state.lower()}",
+            )
+        )
+
+    lines.extend(['</g>', '</svg>'])
+
+    return chr(10).join(lines) + chr(10)
 
 
 def render(repos, updated_on=None):
@@ -133,6 +302,7 @@ def render(repos, updated_on=None):
 
     if not repos:
         return (chr(10) * 2).join([
+            render_summary(repos),
             'No qualifying pull requests in public repositories owned by others.',
             footer,
         ])
@@ -204,7 +374,17 @@ def main():
     current = README.read_text(encoding='utf-8')
     # Validate the placement before fetching; only write after every API page succeeds.
     update_readme(current, '')
-    updated = update_readme(current, render(repositories(token)))
+    repos = repositories(token)
+    updated = update_readme(current, render(repos))
+    svg = render_summary_svg(repos)
+
+    # Generate both outputs before writing either one.
+    # The workflow publishes both files in the same commit.
+    CARD.parent.mkdir(parents=True, exist_ok=True)
+
+    if not CARD.exists() or CARD.read_text(encoding='utf-8') != svg:
+        CARD.write_text(svg, encoding='utf-8')
+
     if updated != current:
         README.write_text(updated, encoding='utf-8')
 
