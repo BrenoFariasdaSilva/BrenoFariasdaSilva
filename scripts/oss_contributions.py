@@ -114,10 +114,10 @@ def render_summary(repos):
     return (
         f"**{total:,} {pr_label} across {len(repos):,} {repo_label}**"
         f"\\n\\n"
-        f"- Merged: **{totals['MERGED']:,}**"
-        f"\\n- Open: **{totals['OPEN']:,}**"
-        f"\\n- Draft: **{totals['DRAFT']:,}**"
-        f"\\n- Closed (unmerged): **{totals['CLOSED']:,}**"
+        f"- :purple_circle: Merged: **{totals['MERGED']:,}**"
+        f"\\n- :green_circle: Open: **{totals['OPEN']:,}**"
+        f"\\n- :white_circle: Draft: **{totals['DRAFT']:,}**"
+        f"\\n- :red_circle: Closed (unmerged): **{totals['CLOSED']:,}**"
         f"\\n- Merge rate (resolved PRs): **{rate}**"
     )
 
@@ -132,10 +132,17 @@ def render(repos):
         for state in STATES:
             links = ', '.join(f"[#{number}]({url})"
                               for number, url in sorted(repo[state].items()))
-            cells.append(links or '—')
-        lines.append(f"| [{repo['name']}]({repo['url']}) | {repo['stars']} | " +
+            cells.append(
+                f"**{len(repo[state]):,}**: {links}" if links else '—'
+            )
+        lines.append(f"| [{repo['name']}]({repo['url']}) | {repo['stars']:,} | " +
                      ' | '.join(cells) + ' |')
-    return render_summary(repos) + '\n\n' + '\n'.join(lines)
+    totals = contribution_totals(repos)
+    total_cells = ' | '.join(
+        f"**{totals[state]:,}**" for state in STATES
+    )
+    lines.append(f"| **Total** | — | {total_cells} |")
+    return render_summary(repos) + '\\n\\n' + '\\n'.join(lines)
 
 
 def update_readme(text, content):
