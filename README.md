@@ -55,7 +55,7 @@ My interests include software engineering, machine learning, distributed systems
 ## OSS Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-![OSS contributions: 53 pull requests; 17 repositories; merge rate (resolved PRs): 78.1%; merged: 25; open: 19; draft: 2; closed unmerged: 7.](assets/oss-contributions.svg)
+<p align="center"><img src="assets/oss-contributions.svg" alt="OSS contributions: 53 pull requests; 17 repositories; merge rate (resolved PRs): 78.1%; merged: 25; open: 19; draft: 2; closed unmerged: 7." /></p>
 
 | Repository | Stars | Merged PRs | Open PRs | Draft PRs | Closed (Unmerged) PRs |
 | --- | ---: | --- | --- | --- | --- |
