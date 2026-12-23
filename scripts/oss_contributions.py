@@ -16,6 +16,7 @@ QUERY = '''query($login: String!, $after: String) {
       pageInfo { hasNextPage endCursor }
       nodes {
         state
+        isDraft
         number
         url
         author { login }
@@ -67,13 +68,17 @@ def repositories(token, user=USER, fetch=graphql):
                 raise ValueError('Invalid pull request metadata')
             if pr['url'].casefold() != f"https://github.com/{name}/pull/{number}".casefold():
                 raise ValueError('Invalid pull request URL')
+            if type(pr['isDraft']) is not bool:
+                raise ValueError('Invalid draft status')
+            if state == 'OPEN' and pr['isDraft']:
+                state = 'DRAFT'
             identity = (key, number)
             if identity in seen_prs:
                 continue
             seen_prs.add(identity)
             row = counts.setdefault(key, {'name': name, 'url': repo['url'],
                                           'stars': repo['stargazerCount'],
-                                          'MERGED': {}, 'OPEN': {}, 'CLOSED': {}})
+                                          'MERGED': {}, 'OPEN': {}, 'DRAFT': {}, 'CLOSED': {}})
             row[state][number] = pr['url']
         page = connection['pageInfo']
         if not page['hasNextPage']:
@@ -88,11 +93,11 @@ def repositories(token, user=USER, fetch=graphql):
 def render(repos):
     if not repos:
         return 'No qualifying pull requests in public repositories owned by others.'
-    lines = ['| Repository | Stars | Merged PRs | Open PRs | Closed (Unmerged) PRs |',
-             '| --- | ---: | --- | --- | --- |']
+    lines = ['| Repository | Stars | Merged PRs | Open PRs | Draft PRs | Closed (Unmerged) PRs |',
+             '| --- | ---: | --- | --- | --- | --- |']
     for repo in repos:
         cells = []
-        for state in ('MERGED', 'OPEN', 'CLOSED'):
+        for state in ('MERGED', 'OPEN', 'DRAFT', 'CLOSED'):
             links = ', '.join(f"[#{number}]({url})"
                               for number, url in sorted(repo[state].items()))
             cells.append(links or '—')
