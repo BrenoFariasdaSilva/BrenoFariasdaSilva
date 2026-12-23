@@ -55,19 +55,25 @@ My interests include software engineering, machine learning, distributed systems
 ## OSS Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-| Repository | Stars | Merged PRs |
-| --- | ---: | ---: |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 108817 | 2 |
-| [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) | 2376 | 1 |
-| [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1439 | 1 |
-| [ishepard/pydriller](https://github.com/ishepard/pydriller) | 983 | 1 |
-| [mauricioaniche/ck](https://github.com/mauricioaniche/ck) | 465 | 1 |
-| [NullVoxPopuli/disk-perf-git-and-pnpm](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm) | 153 | 1 |
-| [dagster-io/hooli-data-eng-pipelines](https://github.com/dagster-io/hooli-data-eng-pipelines) | 30 | 1 |
-| [lee-taejun/AutoMetric](https://github.com/lee-taejun/AutoMetric) | 4 | 1 |
-| [Web-Scraping-Elixir/WebScraping](https://github.com/Web-Scraping-Elixir/WebScraping) | 1 | 2 |
-| [UTFome/UTFome-Backend](https://github.com/UTFome/UTFome-Backend) | 0 | 2 |
-| [UTFome/UTFome-Frontend](https://github.com/UTFome/UTFome-Frontend) | 0 | 12 |
+| Repository | Stars | Merged PRs | Open PRs | Closed (Unmerged) PRs |
+| --- | ---: | --- | --- | --- |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 109217 | [#60251](https://github.com/pingdotgg/t3code/pull/60251), [#60280](https://github.com/pingdotgg/t3code/pull/60280) | [#60371](https://github.com/pingdotgg/t3code/pull/60371), [#60402](https://github.com/pingdotgg/t3code/pull/60402), [#60537](https://github.com/pingdotgg/t3code/pull/60537) | — |
+| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | 23240 | — | [#1501](https://github.com/k4yt3x/video2x/pull/1501) | — |
+| [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 19379 | — | [#4164](https://github.com/gelenmedya/rustyfiles/pull/4164), [#4287](https://github.com/gelenmedya/rustyfiles/pull/4287) | — |
+| [gibbed/SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager) | 9639 | — | [#646](https://github.com/gibbed/SteamAchievementManager/pull/646) | — |
+| [spartan-ng/spartan](https://github.com/spartan-ng/spartan) | 3032 | — | [#1976](https://github.com/spartan-ng/spartan/pull/1976) | — |
+| [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) | 2702 | [#30](https://github.com/cloudspannerecosystem/spannercg/pull/30) | — | — |
+| [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1439 | [#1080](https://github.com/okfn-brasil/querido-diario/pull/1080) | — | — |
+| [ishepard/pydriller](https://github.com/ishepard/pydriller) | 983 | [#299](https://github.com/ishepard/pydriller/pull/299) | — | — |
+| [mauricioaniche/ck](https://github.com/mauricioaniche/ck) | 465 | [#119](https://github.com/mauricioaniche/ck/pull/119) | [#120](https://github.com/mauricioaniche/ck/pull/120) | [#114](https://github.com/mauricioaniche/ck/pull/114), [#115](https://github.com/mauricioaniche/ck/pull/115), [#116](https://github.com/mauricioaniche/ck/pull/116) |
+| [k4yt3x/video2x-qt6](https://github.com/k4yt3x/video2x-qt6) | 224 | — | [#24](https://github.com/k4yt3x/video2x-qt6/pull/24), [#25](https://github.com/k4yt3x/video2x-qt6/pull/25) | — |
+| [NullVoxPopuli/disk-perf-git-and-pnpm](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm) | 153 | [#57](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm/pull/57) | — | [#59](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm/pull/59), [#61](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm/pull/61), [#63](https://github.com/NullVoxPopuli/disk-perf-git-and-pnpm/pull/63) |
+| [dagster-io/hooli-data-eng-pipelines](https://github.com/dagster-io/hooli-data-eng-pipelines) | 30 | [#23](https://github.com/dagster-io/hooli-data-eng-pipelines/pull/23) | — | [#37](https://github.com/dagster-io/hooli-data-eng-pipelines/pull/37) |
+| [boyso/codex-reset](https://github.com/boyso/codex-reset) | 26 | — | [#6](https://github.com/boyso/codex-reset/pull/6), [#9](https://github.com/boyso/codex-reset/pull/9), [#11](https://github.com/boyso/codex-reset/pull/11), [#14](https://github.com/boyso/codex-reset/pull/14), [#16](https://github.com/boyso/codex-reset/pull/16), [#18](https://github.com/boyso/codex-reset/pull/18), [#20](https://github.com/boyso/codex-reset/pull/20), [#22](https://github.com/boyso/codex-reset/pull/22), [#24](https://github.com/boyso/codex-reset/pull/24), [#26](https://github.com/boyso/codex-reset/pull/26) | — |
+| [lee-taejun/AutoMetric](https://github.com/lee-taejun/AutoMetric) | 4 | [#2](https://github.com/lee-taejun/AutoMetric/pull/2) | — | — |
+| [Web-Scraping-Elixir/WebScraping](https://github.com/Web-Scraping-Elixir/WebScraping) | 1 | [#1](https://github.com/Web-Scraping-Elixir/WebScraping/pull/1), [#2](https://github.com/Web-Scraping-Elixir/WebScraping/pull/2) | — | — |
+| [UTFome/UTFome-Backend](https://github.com/UTFome/UTFome-Backend) | 0 | [#11](https://github.com/UTFome/UTFome-Backend/pull/11), [#12](https://github.com/UTFome/UTFome-Backend/pull/12) | — | — |
+| [UTFome/UTFome-Frontend](https://github.com/UTFome/UTFome-Frontend) | 0 | [#44](https://github.com/UTFome/UTFome-Frontend/pull/44), [#65](https://github.com/UTFome/UTFome-Frontend/pull/65), [#70](https://github.com/UTFome/UTFome-Frontend/pull/70), [#72](https://github.com/UTFome/UTFome-Frontend/pull/72), [#74](https://github.com/UTFome/UTFome-Frontend/pull/74), [#76](https://github.com/UTFome/UTFome-Frontend/pull/76), [#81](https://github.com/UTFome/UTFome-Frontend/pull/81), [#82](https://github.com/UTFome/UTFome-Frontend/pull/82), [#83](https://github.com/UTFome/UTFome-Frontend/pull/83), [#84](https://github.com/UTFome/UTFome-Frontend/pull/84), [#101](https://github.com/UTFome/UTFome-Frontend/pull/101), [#108](https://github.com/UTFome/UTFome-Frontend/pull/108) | — | — |
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## Technical stack
