@@ -2,6 +2,7 @@ from datetime import date
 import importlib.util
 from pathlib import Path
 import unittest
+from xml.etree import ElementTree as ET
 
 
 spec = importlib.util.spec_from_file_location('oss', Path(__file__).parents[1] / 'scripts' / 'oss_contributions.py')
@@ -96,12 +97,14 @@ class ContributionsTests(unittest.TestCase):
             'CLOSED': {6: 'url'},
         }]
         summary = oss.render_summary(rows)
-        self.assertIn('6 pull requests across 1 repository', summary)
-        self.assertIn('Merged: **3**', summary)
-        self.assertIn('Open: **1**', summary)
-        self.assertIn('Draft: **1**', summary)
-        self.assertIn('Closed (unmerged): **1**', summary)
-        self.assertIn('**75.0%**', summary)
+        self.assertIn('6 pull requests', summary)
+        self.assertIn('1 repository', summary)
+        self.assertIn('merged: 3', summary)
+        self.assertIn('open: 1', summary)
+        self.assertIn('draft: 1', summary)
+        self.assertIn('closed unmerged: 1', summary)
+        self.assertIn('75.0%', summary)
+        self.assertIn('(assets/oss-contributions.svg)', summary)
 
     def test_merge_rate_without_resolved_pull_requests(self):
         rows = [{
@@ -110,8 +113,8 @@ class ContributionsTests(unittest.TestCase):
             'DRAFT': {},
             'CLOSED': {},
         }]
-        self.assertIn('**N/A**', oss.render_summary(rows))
-        self.assertIn('**N/A**', oss.render_summary([]))
+        self.assertIn('N/A', oss.render_summary(rows))
+        self.assertIn('N/A', oss.render_summary([]))
 
 
     def test_star_formatting_and_cell_counts(self):
@@ -149,11 +152,11 @@ class ContributionsTests(unittest.TestCase):
             '| **Total** | — | **1** | **1** | **1** | **0** |',
             output,
         )
-        for icon in (
-            ':purple_circle:', ':green_circle:',
-            ':white_circle:', ':red_circle:',
+        svg = oss.render_summary_svg(rows)
+        for color in (
+            '#8957E5', '#3FB950', '#8B949E', '#F85149',
         ):
-            self.assertIn(icon, output)
+            self.assertIn(color, svg)
 
 
     def test_markdown_has_real_newlines_and_valid_table_structure(self):
@@ -174,42 +177,22 @@ class ContributionsTests(unittest.TestCase):
 
         lines = output.splitlines()
 
-        self.assertEqual(
-            lines[0],
-            '**4 pull requests across 1 repository**',
+        self.assertTrue(lines[0].startswith('!['))
+        self.assertTrue(
+            lines[0].endswith('(assets/oss-contributions.svg)')
         )
+        self.assertIn('4 pull requests', lines[0])
+        self.assertIn('50.0%', lines[0])
         self.assertEqual(lines[1], '')
-
-        self.assertEqual(
-            lines[2],
-            '- :purple_circle: Merged: **1**',
-        )
-        self.assertEqual(
-            lines[3],
-            '- :green_circle: Open: **1**',
-        )
-        self.assertEqual(
-            lines[4],
-            '- :white_circle: Draft: **1**',
-        )
-        self.assertEqual(
-            lines[5],
-            '- :red_circle: Closed (unmerged): **1**',
-        )
-        self.assertEqual(
-            lines[6],
-            '- Merge rate (resolved PRs): **50.0%**',
-        )
-        self.assertEqual(lines[7], '')
 
         header = (
             '| Repository | Stars | Merged PRs | Open PRs | '
             'Draft PRs | Closed (Unmerged) PRs |'
         )
 
-        self.assertEqual(lines[8], header)
+        self.assertEqual(lines[2], header)
         self.assertEqual(
-            lines[9],
+            lines[3],
             '| --- | ---: | --- | --- | --- | --- |',
         )
 
@@ -289,6 +272,201 @@ class ContributionsTests(unittest.TestCase):
             oss.update_readme(fixed, fixed_content),
             fixed,
         )
+
+
+    def test_svg_reference_design_and_statistics(self):
+        counts = {
+            'MERGED': 25,
+            'OPEN': 19,
+            'DRAFT': 2,
+            'CLOSED': 7,
+        }
+
+        rows = [{
+            state: {i: 'url' for i in range(count)}
+            for state, count in counts.items()
+        }]
+
+        svg = oss.render_summary_svg(rows)
+        root = ET.fromstring(svg)
+
+        ns = {'s': 'http://www.w3.org/2000/svg'}
+
+        self.assertEqual(
+            root.tag,
+            '{http://www.w3.org/2000/svg}svg',
+        )
+
+        self.assertEqual(root.attrib['viewBox'], '0 0 768 260')
+        self.assertEqual(root.attrib['role'], 'img')
+
+        def element(identifier):
+            result = root.find(
+                f".//*[@id='{identifier}']",
+                ns,
+            )
+            self.assertIsNotNone(result)
+            return result
+
+        self.assertEqual(element('total-prs').text, '53')
+        self.assertEqual(element('repositories').text, '1')
+        self.assertEqual(element('merge-rate').text, '78.1%')
+
+        expected_percentages = {
+            'MERGED': '47.2%',
+            'OPEN': '35.8%',
+            'DRAFT': '3.8%',
+            'CLOSED': '13.2%',
+        }
+
+        expected_colors = {
+            'MERGED': '#8957E5',
+            'OPEN': '#3FB950',
+            'DRAFT': '#8B949E',
+            'CLOSED': '#F85149',
+        }
+
+        total_width = 0.0
+        expected_x = oss.BAR_X
+
+        for state in oss.STATES:
+            key = state.lower()
+
+            self.assertEqual(
+                element(f'count-{key}').text,
+                str(counts[state]),
+            )
+
+            self.assertEqual(
+                element(f'percentage-{key}').text,
+                expected_percentages[state],
+            )
+
+            bar = element(f'bar-{key}')
+
+            self.assertEqual(
+                bar.attrib['fill'],
+                expected_colors[state],
+            )
+
+            width = float(bar.attrib['width'])
+
+            self.assertAlmostEqual(
+                width,
+                oss.BAR_WIDTH * counts[state] / 53,
+                places=5,
+            )
+
+            self.assertAlmostEqual(
+                float(bar.attrib['x']),
+                expected_x,
+                places=5,
+            )
+
+            total_width += width
+            expected_x += width
+
+        self.assertAlmostEqual(
+            total_width,
+            oss.BAR_WIDTH,
+            places=5,
+        )
+
+        self.assertIn('#1B1B1B', svg)
+        self.assertIn('#3D3D3D', svg)
+        self.assertIn('rx="15"', svg)
+
+        self.assertEqual(svg, oss.render_summary_svg(rows))
+        self.assertNotIn(chr(92) + 'n', svg)
+
+    def test_svg_empty_dataset(self):
+        svg = oss.render_summary_svg([])
+        root = ET.fromstring(svg)
+
+        def element(identifier):
+            return root.find(f".//*[@id='{identifier}']")
+
+        self.assertEqual(element('total-prs').text, '0')
+        self.assertEqual(element('repositories').text, '0')
+        self.assertEqual(element('merge-rate').text, 'N/A')
+
+        for state in oss.STATES:
+            key = state.lower()
+
+            self.assertEqual(
+                element(f'count-{key}').text,
+                '0',
+            )
+            self.assertEqual(
+                element(f'percentage-{key}').text,
+                '0.0%',
+            )
+            self.assertIsNone(element(f'bar-{key}'))
+
+    def test_svg_single_status_occupies_entire_bar(self):
+        rows = [{
+            'MERGED': {},
+            'OPEN': {1: 'url'},
+            'DRAFT': {},
+            'CLOSED': {},
+        }]
+
+        root = ET.fromstring(oss.render_summary_svg(rows))
+        bar = root.find(".//*[@id='bar-open']")
+
+        self.assertIsNotNone(bar)
+
+        self.assertEqual(
+            float(bar.attrib['width']),
+            oss.BAR_WIDTH,
+        )
+
+        self.assertEqual(
+            root.find(".//*[@id='percentage-open']").text,
+            '100.0%',
+        )
+
+        self.assertEqual(
+            root.find(".//*[@id='merge-rate']").text,
+            'N/A',
+        )
+
+    def test_card_embedding_and_table_preservation(self):
+        rows = [{
+            'name': 'other/repo',
+            'url': 'https://github.com/other/repo',
+            'stars': 12345,
+            'MERGED': {
+                1: 'https://github.com/other/repo/pull/1',
+            },
+            'OPEN': {},
+            'DRAFT': {},
+            'CLOSED': {},
+        }]
+
+        output = oss.render(
+            rows,
+            updated_on=date(2026, 12, 23),
+        )
+
+        self.assertEqual(
+            output.count('](assets/oss-contributions.svg)'),
+            1,
+        )
+
+        self.assertIn(
+            '[#1](https://github.com/other/repo/pull/1)',
+            output,
+        )
+
+        self.assertIn('| 12,345 |', output)
+
+        self.assertTrue(
+            output.endswith('*Last updated: 2026-12-23 (UTC)*')
+        )
+
+        self.assertNotIn(':purple_circle:', output)
+        self.assertNotIn(chr(92) + 'n', output)
 
     def test_section_placement_move_idempotence_and_safety(self):
         base = '# Profile\n\n## Selected projects\n\n### Group\n\n- project\n\n## Next\n\ncontent\n'
