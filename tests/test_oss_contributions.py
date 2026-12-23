@@ -1,3 +1,4 @@
+from datetime import date
 import importlib.util
 from pathlib import Path
 import unittest
@@ -153,6 +154,141 @@ class ContributionsTests(unittest.TestCase):
             ':white_circle:', ':red_circle:',
         ):
             self.assertIn(icon, output)
+
+
+    def test_markdown_has_real_newlines_and_valid_table_structure(self):
+        rows = [{
+            'name': 'other/a',
+            'url': 'https://github.com/other/a',
+            'stars': 109321,
+            'MERGED': {1: 'https://github.com/other/a/pull/1'},
+            'OPEN': {2: 'https://github.com/other/a/pull/2'},
+            'DRAFT': {3: 'https://github.com/other/a/pull/3'},
+            'CLOSED': {4: 'https://github.com/other/a/pull/4'},
+        }]
+
+        output = oss.render(rows, updated_on=date(2026, 12, 23))
+
+        # Reject literal backslash-n sequences.
+        self.assertNotIn(chr(92) + 'n', output)
+
+        lines = output.splitlines()
+
+        self.assertEqual(
+            lines[0],
+            '**4 pull requests across 1 repository**',
+        )
+        self.assertEqual(lines[1], '')
+
+        self.assertEqual(
+            lines[2],
+            '- :purple_circle: Merged: **1**',
+        )
+        self.assertEqual(
+            lines[3],
+            '- :green_circle: Open: **1**',
+        )
+        self.assertEqual(
+            lines[4],
+            '- :white_circle: Draft: **1**',
+        )
+        self.assertEqual(
+            lines[5],
+            '- :red_circle: Closed (unmerged): **1**',
+        )
+        self.assertEqual(
+            lines[6],
+            '- Merge rate (resolved PRs): **50.0%**',
+        )
+        self.assertEqual(lines[7], '')
+
+        header = (
+            '| Repository | Stars | Merged PRs | Open PRs | '
+            'Draft PRs | Closed (Unmerged) PRs |'
+        )
+
+        self.assertEqual(lines[8], header)
+        self.assertEqual(
+            lines[9],
+            '| --- | ---: | --- | --- | --- | --- |',
+        )
+
+        table = [line for line in lines if line.startswith('|')]
+        self.assertEqual(len(table), 4)
+
+        for line in table:
+            self.assertTrue(line.endswith('|'))
+            self.assertEqual(line.count('|'), 7)
+
+        self.assertIn('| 109,321 |', table[2])
+
+        for number in range(1, 5):
+            self.assertIn(
+                f"[#{number}](https://github.com/other/a/pull/{number})",
+                table[2],
+            )
+
+        self.assertEqual(
+            table[-1],
+            f'| **Total** | {chr(8212)} | **1** | **1** | **1** | **1** |',
+        )
+
+        self.assertEqual(lines[-2], '')
+        self.assertEqual(
+            lines[-1],
+            '*Last updated: 2026-12-23 (UTC)*',
+        )
+
+    def test_refresh_date_and_idempotence(self):
+        day = date(2026, 12, 23)
+
+        first = oss.render([], updated_on=day)
+        second = oss.render([], updated_on=day)
+
+        self.assertEqual(first, second)
+        self.assertNotIn(chr(92) + 'n', first)
+        self.assertTrue(
+            first.endswith('*Last updated: 2026-12-23 (UTC)*')
+        )
+        self.assertNotEqual(
+            first,
+            oss.render([], updated_on=date(2026, 12, 24)),
+        )
+
+    def test_broken_readme_section_is_replaced(self):
+        base = chr(10).join([
+            '# Profile',
+            '',
+            '## Selected projects',
+            '',
+            '- Project',
+            '',
+            '## Next',
+            '',
+            'Unrelated content',
+            '',
+        ])
+
+        broken = oss.update_readme(
+            base,
+            'Broken' + chr(92) + 'n' + 'table',
+        )
+
+        fixed_content = oss.render(
+            [],
+            updated_on=date(2026, 12, 23),
+        )
+
+        fixed = oss.update_readme(broken, fixed_content)
+
+        self.assertNotIn(chr(92) + 'n', fixed)
+        self.assertIn('Unrelated content', fixed)
+        self.assertEqual(fixed.count(oss.START), 1)
+        self.assertEqual(fixed.count(oss.END), 1)
+        self.assertEqual(
+            oss.update_readme(fixed, fixed_content),
+            fixed,
+        )
 
     def test_section_placement_move_idempotence_and_safety(self):
         base = '# Profile\n\n## Selected projects\n\n### Group\n\n- project\n\n## Next\n\ncontent\n'
