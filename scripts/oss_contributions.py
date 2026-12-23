@@ -90,6 +90,38 @@ def repositories(token, user=USER, fetch=graphql):
     return sorted(counts.values(), key=lambda repo: (-repo['stars'], repo['name'].casefold()))
 
 
+STATES = ('MERGED', 'OPEN', 'DRAFT', 'CLOSED')
+
+
+def contribution_totals(repos):
+    return {
+        state: sum(len(repo[state]) for repo in repos)
+        for state in STATES
+    }
+
+
+def render_summary(repos):
+    totals = contribution_totals(repos)
+    total = sum(totals.values())
+    resolved = totals['MERGED'] + totals['CLOSED']
+    rate = (
+        f"{totals['MERGED'] / resolved:.1%}"
+        if resolved else "N/A"
+    )
+
+    pr_label = 'pull request' if total == 1 else 'pull requests'
+    repo_label = 'repository' if len(repos) == 1 else 'repositories'
+    return (
+        f"**{total:,} {pr_label} across {len(repos):,} {repo_label}**"
+        f"\\n\\n"
+        f"- Merged: **{totals['MERGED']:,}**"
+        f"\\n- Open: **{totals['OPEN']:,}**"
+        f"\\n- Draft: **{totals['DRAFT']:,}**"
+        f"\\n- Closed (unmerged): **{totals['CLOSED']:,}**"
+        f"\\n- Merge rate (resolved PRs): **{rate}**"
+    )
+
+
 def render(repos):
     if not repos:
         return 'No qualifying pull requests in public repositories owned by others.'
@@ -97,13 +129,13 @@ def render(repos):
              '| --- | ---: | --- | --- | --- | --- |']
     for repo in repos:
         cells = []
-        for state in ('MERGED', 'OPEN', 'DRAFT', 'CLOSED'):
+        for state in STATES:
             links = ', '.join(f"[#{number}]({url})"
                               for number, url in sorted(repo[state].items()))
             cells.append(links or '—')
         lines.append(f"| [{repo['name']}]({repo['url']}) | {repo['stars']} | " +
                      ' | '.join(cells) + ' |')
-    return '\n'.join(lines)
+    return render_summary(repos) + '\n\n' + '\n'.join(lines)
 
 
 def update_readme(text, content):

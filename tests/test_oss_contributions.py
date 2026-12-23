@@ -86,6 +86,32 @@ class ContributionsTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'draft status'):
             oss.repositories('token', fetch=lambda *_: page)
 
+
+    def test_contribution_summary_and_merge_rate(self):
+        rows = [{
+            'MERGED': {1: 'url', 2: 'url', 3: 'url'},
+            'OPEN': {4: 'url'},
+            'DRAFT': {5: 'url'},
+            'CLOSED': {6: 'url'},
+        }]
+        summary = oss.render_summary(rows)
+        self.assertIn('6 pull requests across 1 repository', summary)
+        self.assertIn('Merged: **3**', summary)
+        self.assertIn('Open: **1**', summary)
+        self.assertIn('Draft: **1**', summary)
+        self.assertIn('Closed (unmerged): **1**', summary)
+        self.assertIn('**75.0%**', summary)
+
+    def test_merge_rate_without_resolved_pull_requests(self):
+        rows = [{
+            'MERGED': {},
+            'OPEN': {1: 'url'},
+            'DRAFT': {},
+            'CLOSED': {},
+        }]
+        self.assertIn('**N/A**', oss.render_summary(rows))
+        self.assertIn('**N/A**', oss.render_summary([]))
+
     def test_section_placement_move_idempotence_and_safety(self):
         base = '# Profile\n\n## Selected projects\n\n### Group\n\n- project\n\n## Next\n\ncontent\n'
         updated = oss.update_readme(base, 'table')
