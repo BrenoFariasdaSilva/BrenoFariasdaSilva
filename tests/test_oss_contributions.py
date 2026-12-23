@@ -52,8 +52,8 @@ class ContributionsTests(unittest.TestCase):
                 'pageInfo': {'hasNextPage': False, 'endCursor': None}}}}
         output = oss.render(oss.repositories('token', fetch=lambda *_: page))
         self.assertIn('| Merged PRs | Open PRs | Draft PRs | Closed (Unmerged) PRs |', output)
-        self.assertIn('| [#1](https://github.com/other/a/pull/1), [#3](https://github.com/other/a/pull/3) | [#2](https://github.com/other/a/pull/2) | — | [#4](https://github.com/other/a/pull/4) |', output)
-        self.assertIn('| — | — | — | [#1](https://github.com/other/b/pull/1) |', output)
+        self.assertIn('| **2**: [#1](https://github.com/other/a/pull/1), [#3](https://github.com/other/a/pull/3) | **1**: [#2](https://github.com/other/a/pull/2) | — | **1**: [#4](https://github.com/other/a/pull/4) |', output)
+        self.assertIn('| — | — | — | **1**: [#1](https://github.com/other/b/pull/1) |', output)
 
 
     def test_draft_classification_is_mutually_exclusive(self):
@@ -111,6 +111,48 @@ class ContributionsTests(unittest.TestCase):
         }]
         self.assertIn('**N/A**', oss.render_summary(rows))
         self.assertIn('**N/A**', oss.render_summary([]))
+
+
+    def test_star_formatting_and_cell_counts(self):
+        rows = [{
+            'name': 'other/a',
+            'url': 'https://github.com/other/a',
+            'stars': 109217,
+            'MERGED': {
+                1: 'https://github.com/other/a/pull/1',
+                2: 'https://github.com/other/a/pull/2',
+            },
+            'OPEN': {},
+            'DRAFT': {},
+            'CLOSED': {},
+        }]
+        output = oss.render(rows)
+        self.assertIn('| 109,217 |', output)
+        self.assertIn('**2**: [#1]', output)
+        self.assertIn('[#2](https://github.com/other/a/pull/2)', output)
+        self.assertIn('| — | — | — |', output)
+
+
+    def test_total_row_and_status_indicators(self):
+        rows = [{
+            'name': 'other/a',
+            'url': 'https://github.com/other/a',
+            'stars': 100,
+            'MERGED': {1: 'https://github.com/other/a/pull/1'},
+            'OPEN': {2: 'https://github.com/other/a/pull/2'},
+            'DRAFT': {3: 'https://github.com/other/a/pull/3'},
+            'CLOSED': {},
+        }]
+        output = oss.render(rows)
+        self.assertIn(
+            '| **Total** | — | **1** | **1** | **1** | **0** |',
+            output,
+        )
+        for icon in (
+            ':purple_circle:', ':green_circle:',
+            ':white_circle:', ':red_circle:',
+        ):
+            self.assertIn(icon, output)
 
     def test_section_placement_move_idempotence_and_safety(self):
         base = '# Profile\n\n## Selected projects\n\n### Group\n\n- project\n\n## Next\n\ncontent\n'
