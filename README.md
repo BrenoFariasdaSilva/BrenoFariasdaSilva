@@ -57,7 +57,8 @@ My interests include software engineering, machine learning, distributed systems
 <!-- OSS-CONTRIBUTIONS:START -->
 | Repository | Stars | Merged PRs |
 | --- | ---: | ---: |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 107754 | 2 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 108817 | 2 |
+| [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) | 2376 | 1 |
 | [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1439 | 1 |
 | [ishepard/pydriller](https://github.com/ishepard/pydriller) | 983 | 1 |
 | [mauricioaniche/ck](https://github.com/mauricioaniche/ck) | 465 | 1 |
