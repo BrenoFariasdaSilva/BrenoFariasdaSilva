@@ -240,14 +240,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-2. Updated pull request [cloudspannerecosystem/spannercg #30](https://github.com/cloudspannerecosystem/spannercg/pull/30)
-3. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #188](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/188)
-4. Closed issue [BrenoFariasdaSilva/DDoS-Detector #187](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/187)
-5. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #188](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/188)
-6. Updated issue [BrenoFariasdaSilva/DDoS-Detector #187](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/187)
-7. Opened issue [BrenoFariasdaSilva/DDoS-Detector #187](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/187)
-8. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #186](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/186)
+1. Updated pull request [BrenoFariasdaSilva/GitHub-Wrapped #60](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/pull/60)
+2. Closed issue [BrenoFariasdaSilva/GitHub-Wrapped #59](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/issues/59)
+3. Opened pull request [BrenoFariasdaSilva/GitHub-Wrapped #60](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/pull/60)
+4. Updated issue [BrenoFariasdaSilva/GitHub-Wrapped #59](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/issues/59)
+5. Opened issue [BrenoFariasdaSilva/GitHub-Wrapped #59](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/issues/59)
+6. Updated pull request [BrenoFariasdaSilva/GitHub-Wrapped #58](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/pull/58)
+7. Closed issue [BrenoFariasdaSilva/GitHub-Wrapped #57](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/issues/57)
+8. Opened pull request [BrenoFariasdaSilva/GitHub-Wrapped #58](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/pull/58)
 <!--END_SECTION:activity-->
 
 ## LeetCode
