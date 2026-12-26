@@ -179,7 +179,7 @@ My interests include software engineering, machine learning, distributed systems
 ### GitHub Wrapped
 
 <p align="center">
-  <a href="https://github.com/BrenoFariasdaSilva/GitHub-Wrapped"><img alt="GitHub Wrapped" src="https://raw.githubusercontent.com/BrenoFariasdaSilva/BrenoFariasdaSilva/wrapped-cards/profile/github-wrapped.svg" width="800"></a>
+  <a href="https://github-wrapped-e83.pages.dev/profiles/BrenoFariasDaSilva?year=2026"><img src="https://github-wrapped-e83.pages.dev/api/card?username=BrenoFariasDaSilva&amp;year=2026&amp;theme=festival&amp;size=embed&amp;style=bento" alt="@BrenoFariasDaSilva's Git Wrapped 2026" /></a>
 </p>
 
 ### Contribution activity
