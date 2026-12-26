@@ -240,14 +240,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #190](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/190)
-2. Closed issue [BrenoFariasdaSilva/DDoS-Detector #189](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/189)
-3. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #190](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/190)
-4. Updated issue [BrenoFariasdaSilva/DDoS-Detector #189](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/189)
-5. Opened issue [BrenoFariasdaSilva/DDoS-Detector #189](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/189)
-6. Published or updated a release in [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector/releases)
-7. Pushed to [BrenoFariasdaSilva/GitHub-Wrapped](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped)
-8. Reopened issue [BrenoFariasdaSilva/GitHub-Wrapped #62](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/issues/62)
+1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #192](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/192)
+2. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #192](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/192)
+3. Closed pull request [BrenoFariasdaSilva/GitHub-Wrapped #66](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/pull/66)
+4. Updated pull request [BrenoFariasdaSilva/GitHub-Wrapped #64](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/pull/64)
+5. Opened pull request [BrenoFariasdaSilva/GitHub-Wrapped #64](https://github.com/BrenoFariasdaSilva/GitHub-Wrapped/pull/64)
+6. Updated issue [BrenoFariasdaSilva/DDoS-Detector #191](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/191)
+7. Opened issue [BrenoFariasdaSilva/DDoS-Detector #191](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/191)
+8. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
 <!--END_SECTION:activity-->
 
 ## LeetCode
