@@ -244,14 +244,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #221](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/221)
-2. Closed issue [BrenoFariasdaSilva/DDoS-Detector #220](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/220)
-3. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #221](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/221)
-4. Opened issue [BrenoFariasdaSilva/DDoS-Detector #220](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/220)
-5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #220](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/220)
-6. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-7. Created issue discussion [BrenoFariasdaSilva/DDoS-Detector #213](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/213)
-8. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #219](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/219)
+1. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+2. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #225](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/225)
+3. Closed issue [BrenoFariasdaSilva/DDoS-Detector #224](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/224)
+4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #225](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/225)
+5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #224](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/224)
+6. Opened issue [BrenoFariasdaSilva/DDoS-Detector #224](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/224)
+7. Pushed to [BrenoFariasdaSilva/Strata](https://github.com/BrenoFariasdaSilva/Strata)
+8. Pushed to [BrenoFariasdaSilva/cloudsimplus](https://github.com/BrenoFariasdaSilva/cloudsimplus)
 <!--END_SECTION:activity-->
 
 ## LeetCode
