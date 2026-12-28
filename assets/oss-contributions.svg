@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="768" height="260" viewBox="0 0 768 260" role="img" aria-labelledby="title description">
 <title id="title">OSS contribution statistics</title>
-<desc id="description">55 pull requests across 19 repositories. Merge rate among resolved pull requests: 74.3%. Merged: 26; Open: 20; Draft: 0; Closed (unmerged): 9.</desc>
+<desc id="description">58 pull requests across 21 repositories. Merge rate among resolved pull requests: 74.3%. Merged: 26; Open: 23; Draft: 0; Closed (unmerged): 9.</desc>
 <defs>
 <clipPath id="distribution-clip">
 <rect x="16" y="87" width="736" height="4" rx="2"/>
@@ -9,25 +9,25 @@
 <rect x="0.5" y="0.5" width="767" height="259" rx="15" fill="#1B1B1B" stroke="#3D3D3D"/>
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="16" y="30" font-size="14" font-weight="400" fill="#C9C9C9" text-anchor="start">Total PRs</text>
-<text id="total-prs" x="16" y="68" font-size="24" font-weight="700" fill="#E6E6E6" text-anchor="start">55</text>
+<text id="total-prs" x="16" y="68" font-size="24" font-weight="700" fill="#E6E6E6" text-anchor="start">58</text>
 <text x="264" y="30" font-size="14" font-weight="400" fill="#C9C9C9" text-anchor="start">Repositories</text>
-<text id="repositories" x="264" y="68" font-size="24" font-weight="700" fill="#E6E6E6" text-anchor="start">19</text>
+<text id="repositories" x="264" y="68" font-size="24" font-weight="700" fill="#E6E6E6" text-anchor="start">21</text>
 <text x="512" y="30" font-size="14" font-weight="400" fill="#C9C9C9" text-anchor="start">Merge rate</text>
 <text id="merge-rate" x="512" y="68" font-size="24" font-weight="700" fill="#E6E6E6" text-anchor="start">74.3%</text>
 <rect x="16" y="87" width="736" height="4" rx="2" fill="#3D3D3D"/>
 <g id="distribution" clip-path="url(#distribution-clip)">
-<rect id="bar-merged" x="16.000000" y="87" width="347.927273" height="4" fill="#8957E5"/>
-<rect id="bar-open" x="363.927273" y="87" width="267.636364" height="4" fill="#3FB950"/>
-<rect id="bar-closed" x="631.563636" y="87" width="120.436364" height="4" fill="#F85149"/>
+<rect id="bar-merged" x="16.000000" y="87" width="329.931034" height="4" fill="#8957E5"/>
+<rect id="bar-open" x="345.931034" y="87" width="291.862069" height="4" fill="#3FB950"/>
+<rect id="bar-closed" x="637.793103" y="87" width="114.206897" height="4" fill="#F85149"/>
 </g>
 <circle cx="21" cy="112" r="5" fill="#8957E5"/>
 <text x="34" y="117" font-size="15" font-weight="400" fill="#E6E6E6" text-anchor="start">Merged</text>
 <text id="count-merged" x="706" y="117" font-size="15" font-weight="700" fill="#E6E6E6" text-anchor="end">26</text>
-<text id="percentage-merged" x="752" y="117" font-size="13" font-weight="400" fill="#C9C9C9" text-anchor="end">47.3%</text>
+<text id="percentage-merged" x="752" y="117" font-size="13" font-weight="400" fill="#C9C9C9" text-anchor="end">44.8%</text>
 <circle cx="21" cy="150" r="5" fill="#3FB950"/>
 <text x="34" y="155" font-size="15" font-weight="400" fill="#E6E6E6" text-anchor="start">Open</text>
-<text id="count-open" x="706" y="155" font-size="15" font-weight="700" fill="#E6E6E6" text-anchor="end">20</text>
-<text id="percentage-open" x="752" y="155" font-size="13" font-weight="400" fill="#C9C9C9" text-anchor="end">36.4%</text>
+<text id="count-open" x="706" y="155" font-size="15" font-weight="700" fill="#E6E6E6" text-anchor="end">23</text>
+<text id="percentage-open" x="752" y="155" font-size="13" font-weight="400" fill="#C9C9C9" text-anchor="end">39.7%</text>
 <circle cx="21" cy="188" r="5" fill="#8B949E"/>
 <text x="34" y="193" font-size="15" font-weight="400" fill="#E6E6E6" text-anchor="start">Draft</text>
 <text id="count-draft" x="706" y="193" font-size="15" font-weight="700" fill="#E6E6E6" text-anchor="end">0</text>
@@ -35,6 +35,6 @@
 <circle cx="21" cy="226" r="5" fill="#F85149"/>
 <text x="34" y="231" font-size="15" font-weight="400" fill="#E6E6E6" text-anchor="start">Closed (unmerged)</text>
 <text id="count-closed" x="706" y="231" font-size="15" font-weight="700" fill="#E6E6E6" text-anchor="end">9</text>
-<text id="percentage-closed" x="752" y="231" font-size="13" font-weight="400" fill="#C9C9C9" text-anchor="end">16.4%</text>
+<text id="percentage-closed" x="752" y="231" font-size="13" font-weight="400" fill="#C9C9C9" text-anchor="end">15.5%</text>
 </g>
 </svg>
