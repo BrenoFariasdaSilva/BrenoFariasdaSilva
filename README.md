@@ -55,19 +55,21 @@ My interests include software engineering, machine learning, distributed systems
 ## OSS Contributions
 
 <!-- OSS-CONTRIBUTIONS:START -->
-<p align="center"><img src="assets/oss-contributions.svg" alt="OSS contributions: 58 pull requests; 21 repositories; merge rate (resolved PRs): 74.3%; merged: 26; open: 23; draft: 0; closed unmerged: 9." /></p>
+<p align="center"><img src="assets/oss-contributions.svg" alt="OSS contributions: 60 pull requests; 23 repositories; merge rate (resolved PRs): 74.3%; merged: 26; open: 25; draft: 0; closed unmerged: 9." /></p>
 
 | Repository | Stars | Merged PRs | Open PRs | Draft PRs | Closed (Unmerged) PRs |
 | --- | ---: | --- | --- | --- | --- |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 115,565 | **2**: [#60251](https://github.com/pingdotgg/t3code/pull/60251), [#60280](https://github.com/pingdotgg/t3code/pull/60280) | **1**: [#60371](https://github.com/pingdotgg/t3code/pull/60371) | — | **2**: [#60402](https://github.com/pingdotgg/t3code/pull/60402), [#60537](https://github.com/pingdotgg/t3code/pull/60537) |
-| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 70,945 | — | **2**: [#11950](https://github.com/Niko1221/Strata/pull/11950), [#11951](https://github.com/Niko1221/Strata/pull/11951) | — | — |
-| [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 25,502 | — | **2**: [#4164](https://github.com/gelenmedya/rustyfiles/pull/4164), [#4287](https://github.com/gelenmedya/rustyfiles/pull/4287) | — | — |
-| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | 23,327 | — | **1**: [#1501](https://github.com/k4yt3x/video2x/pull/1501) | — | — |
-| [gibbed/SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager) | 9,669 | — | **1**: [#646](https://github.com/gibbed/SteamAchievementManager/pull/646) | — | — |
-| [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) | 4,140 | **1**: [#30](https://github.com/cloudspannerecosystem/spannercg/pull/30) | — | — | — |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 117,108 | **2**: [#60251](https://github.com/pingdotgg/t3code/pull/60251), [#60280](https://github.com/pingdotgg/t3code/pull/60280) | **1**: [#60371](https://github.com/pingdotgg/t3code/pull/60371) | — | **2**: [#60402](https://github.com/pingdotgg/t3code/pull/60402), [#60537](https://github.com/pingdotgg/t3code/pull/60537) |
+| [Niko1221/Strata](https://github.com/Niko1221/Strata) | 71,497 | — | **2**: [#11950](https://github.com/Niko1221/Strata/pull/11950), [#11951](https://github.com/Niko1221/Strata/pull/11951) | — | — |
+| [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | 26,534 | — | **2**: [#4164](https://github.com/gelenmedya/rustyfiles/pull/4164), [#4287](https://github.com/gelenmedya/rustyfiles/pull/4287) | — | — |
+| [k4yt3x/video2x](https://github.com/k4yt3x/video2x) | 23,338 | — | **1**: [#1501](https://github.com/k4yt3x/video2x/pull/1501) | — | — |
+| [systemd/systemd](https://github.com/systemd/systemd) | 17,185 | — | **1**: [#45691](https://github.com/systemd/systemd/pull/45691) | — | — |
+| [gibbed/SteamAchievementManager](https://github.com/gibbed/SteamAchievementManager) | 9,682 | — | **1**: [#646](https://github.com/gibbed/SteamAchievementManager/pull/646) | — | — |
+| [cloudspannerecosystem/spannercg](https://github.com/cloudspannerecosystem/spannercg) | 4,295 | **1**: [#30](https://github.com/cloudspannerecosystem/spannercg/pull/30) | — | — | — |
 | [spartan-ng/spartan](https://github.com/spartan-ng/spartan) | 3,039 | — | **1**: [#1976](https://github.com/spartan-ng/spartan/pull/1976) | — | — |
-| [pingdotgg/t3os](https://github.com/pingdotgg/t3os) | 1,767 | **1**: [#157](https://github.com/pingdotgg/t3os/pull/157) | — | — | — |
-| [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1,441 | **1**: [#1080](https://github.com/okfn-brasil/querido-diario/pull/1080) | — | — | — |
+| [linux-test-project/ltp](https://github.com/linux-test-project/ltp) | 2,637 | — | **1**: [#1352](https://github.com/linux-test-project/ltp/pull/1352) | — | — |
+| [pingdotgg/t3os](https://github.com/pingdotgg/t3os) | 1,843 | **1**: [#157](https://github.com/pingdotgg/t3os/pull/157) | — | — | — |
+| [okfn-brasil/querido-diario](https://github.com/okfn-brasil/querido-diario) | 1,442 | **1**: [#1080](https://github.com/okfn-brasil/querido-diario/pull/1080) | — | — | — |
 | [abntex/abntex2](https://github.com/abntex/abntex2) | 1,162 | — | **1**: [#280](https://github.com/abntex/abntex2/pull/280) | — | — |
 | [ishepard/pydriller](https://github.com/ishepard/pydriller) | 984 | **1**: [#299](https://github.com/ishepard/pydriller/pull/299) | — | — | — |
 | [cloudsimplus/cloudsimplus](https://github.com/cloudsimplus/cloudsimplus) | 492 | — | **1**: [#658](https://github.com/cloudsimplus/cloudsimplus/pull/658) | — | — |
@@ -80,9 +82,9 @@ My interests include software engineering, machine learning, distributed systems
 | [Web-Scraping-Elixir/WebScraping](https://github.com/Web-Scraping-Elixir/WebScraping) | 1 | **2**: [#1](https://github.com/Web-Scraping-Elixir/WebScraping/pull/1), [#2](https://github.com/Web-Scraping-Elixir/WebScraping/pull/2) | — | — | — |
 | [UTFome/UTFome-Backend](https://github.com/UTFome/UTFome-Backend) | 0 | **2**: [#11](https://github.com/UTFome/UTFome-Backend/pull/11), [#12](https://github.com/UTFome/UTFome-Backend/pull/12) | — | — | — |
 | [UTFome/UTFome-Frontend](https://github.com/UTFome/UTFome-Frontend) | 0 | **12**: [#44](https://github.com/UTFome/UTFome-Frontend/pull/44), [#65](https://github.com/UTFome/UTFome-Frontend/pull/65), [#70](https://github.com/UTFome/UTFome-Frontend/pull/70), [#72](https://github.com/UTFome/UTFome-Frontend/pull/72), [#74](https://github.com/UTFome/UTFome-Frontend/pull/74), [#76](https://github.com/UTFome/UTFome-Frontend/pull/76), [#81](https://github.com/UTFome/UTFome-Frontend/pull/81), [#82](https://github.com/UTFome/UTFome-Frontend/pull/82), [#83](https://github.com/UTFome/UTFome-Frontend/pull/83), [#84](https://github.com/UTFome/UTFome-Frontend/pull/84), [#101](https://github.com/UTFome/UTFome-Frontend/pull/101), [#108](https://github.com/UTFome/UTFome-Frontend/pull/108) | — | — | — |
-| **Total** | — | **26** | **23** | **0** | **9** |
+| **Total** | — | **26** | **25** | **0** | **9** |
 
-*Last updated: 2026-12-29 (UTC)*
+*Last updated: 2026-12-30 (UTC)*
 <!-- OSS-CONTRIBUTIONS:END -->
 
 ## Technical stack
