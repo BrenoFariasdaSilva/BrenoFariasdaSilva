@@ -246,14 +246,14 @@ CSV                                23 hrs 34 mins        ░░░░░░░�
 ## Recent public GitHub activity
 
 <!--START_SECTION:activity-->
-1. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #307](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/307)
-2. Closed issue [BrenoFariasdaSilva/DDoS-Detector #306](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/306)
-3. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
-4. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #307](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/307)
-5. Updated issue [BrenoFariasdaSilva/DDoS-Detector #306](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/306)
-6. Opened issue [BrenoFariasdaSilva/DDoS-Detector #306](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/306)
-7. Closed issue [BrenoFariasdaSilva/DDoS-Detector #269](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/269)
-8. Created issue discussion [BrenoFariasdaSilva/DDoS-Detector #269](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/269)
+1. Created issue discussion [gelenmedya/rustyfiles #4287](https://github.com/gelenmedya/rustyfiles/issues/4287)
+2. Pushed to [BrenoFariasdaSilva/DDoS-Detector](https://github.com/BrenoFariasdaSilva/DDoS-Detector)
+3. Pushed to [BrenoFariasdaSilva/systemd](https://github.com/BrenoFariasdaSilva/systemd)
+4. Closed issue [BrenoFariasdaSilva/DDoS-Detector #312](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/312)
+5. Created issue discussion [BrenoFariasdaSilva/DDoS-Detector #312](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/312)
+6. Updated pull request [BrenoFariasdaSilva/DDoS-Detector #346](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/346)
+7. Closed issue [BrenoFariasdaSilva/DDoS-Detector #329](https://github.com/BrenoFariasdaSilva/DDoS-Detector/issues/329)
+8. Opened pull request [BrenoFariasdaSilva/DDoS-Detector #346](https://github.com/BrenoFariasdaSilva/DDoS-Detector/pull/346)
 <!--END_SECTION:activity-->
 
 ## LeetCode
