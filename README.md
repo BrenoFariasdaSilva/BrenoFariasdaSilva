@@ -220,21 +220,21 @@ All-time WakaTime data; the table shows selected languages and the percentages r
 <!--START_SECTION:waka-->
 
 ```text
-From: 09 July 2021 - To: 30 December 2026
+From: 09 July 2021 - To: 31 December 2026
 
-Total Time: 4,626 hrs 20 mins
+Total Time: 4,638 hrs 47 mins
 
-Python                             2,499 hrs 36 mins     █████████████▓░░░░░░░░░░░   54.03 %
-Bash                               478 hrs 24 mins       ██▓░░░░░░░░░░░░░░░░░░░░░░   10.34 %
-Markdown                           251 hrs 38 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.44 %
-C                                  244 hrs 54 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.29 %
-TypeScript                         164 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 %
-Other                              163 hrs 59 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 %
-Text                               158 hrs 7 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 %
-Java                               154 hrs 39 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 %
-BibTeX                             68 hrs 49 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.49 %
-TeX                                53 hrs 56 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.17 %
-AutoHotkey                         53 hrs 26 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.16 %
+Python                             2,499 hrs 36 mins     █████████████▒░░░░░░░░░░░   53.88 %
+Bash                               478 hrs 24 mins       ██▓░░░░░░░░░░░░░░░░░░░░░░   10.31 %
+Markdown                           252 hrs 19 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.44 %
+C                                  244 hrs 54 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.28 %
+Other                              173 hrs 21 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 %
+TypeScript                         164 hrs 29 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.55 %
+Text                               160 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.46 %
+Java                               154 hrs 39 mins       ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.33 %
+BibTeX                             68 hrs 49 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.48 %
+TeX                                53 hrs 56 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.16 %
+AutoHotkey                         53 hrs 26 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.15 %
 C#                                 48 hrs 3 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.04 %
 JavaScript                         43 hrs 36 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.94 %
 Makefile                           38 hrs 17 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.83 %
